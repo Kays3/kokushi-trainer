@@ -16,6 +16,21 @@ export const DrillQuestionSchema = z
     explanationJa: z.string().min(10),
     /** Short English notes for a USMLE-trained reader. */
     notesEn: z.string().min(10),
+    /**
+     * One note per option, in the same order as `options`: the clue that
+     * supports or rules it out, and for a tempting distractor, when it would
+     * become the right choice. Feedback shows each note next to its option,
+     * so the pairing survives option shuffling.
+     */
+    optionNotesJa: z.array(z.string().min(5)).length(5).optional(),
+    /** The single finding that decides the answer (判断の分かれ目). */
+    pivotJa: z.string().min(5).optional(),
+    /** Id of the item this one varies by changing one finding. */
+    variantOf: z.string().optional(),
+    /** Where the Japan-specific content was checked. */
+    sources: z
+      .array(z.object({ title: z.string().min(3), url: z.url({ protocol: /^https$/ }) }))
+      .optional(),
     /** Optional pointer to a case this question reinforces. */
     relatedCaseId: z.string().optional(),
     source: z.enum(["seed", "generated"]).default("seed"),

@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { AREAS, type Area } from "@/lib/cases/schema";
 import { OPTION_LABELS, type DrillQuestion } from "@/lib/drills/schema";
-import { gradeDrill, SECONDS_PER_ITEM } from "@/lib/drills/index";
+import { displayLabels, gradeDrill, SECONDS_PER_ITEM, shuffledOrder } from "@/lib/drills/index";
 import type { ExerciseItem } from "@/lib/exercises/types";
 import { interleave } from "@/lib/srs/schedule";
-import { dueDrillIds, dueItems, generatedDrills, recordAttempt, saveGeneratedDrill } from "@/lib/storage/db";
+import { dueDrillIds, dueItems, generatedDrills, missedDrillIds, recordAttempt, saveGeneratedDrill } from "@/lib/storage/db";
 import { ExerciseCard } from "./ExerciseCard";
 import { EnNote, Gloss } from "./Gloss";
 
@@ -32,6 +32,15 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
   const [claude, setClaude] = useState(false);
   const [genBusy, setGenBusy] = useState(false);
   const [genError, setGenError] = useState<string | null>(null);
+  /** Missed items stored in IndexedDB: shown on the start screen, survives reloads. */
+  const [missedIds, setMissedIds] = useState<string[]>([]);
+  /** Items missed in the current run, for the end-of-session retry. */
+  const [sessionMisses, setSessionMisses] = useState<DrillQuestion[]>([]);
+  const [reviewMode, setReviewMode] = useState(false);
+
+  useEffect(() => {
+    missedDrillIds().then(setMissedIds).catch(() => {});
+  }, [steps]);
 
   useEffect(() => {
     generatedDrills().then(setExtra).catch(() => {});
@@ -41,7 +50,18 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
       .catch(() => {});
   }, []);
 
-  const pool = [...seedDrills, ...extra].filter((q) => area === "all" || q.area === area);
+  const all = [...seedDrills, ...extra];
+  const pool = all.filter((q) => area === "all" || q.area === area);
+  const missedQs = missedIds.map((id) => all.find((q) => q.id === id)).filter((q): q is DrillQuestion => Boolean(q));
+
+  /** Re-attempt specific items now, without waiting for them to fall due and without interleaved exercises. */
+  function startReview(qs: DrillQuestion[]) {
+    setSteps(qs.map((q) => ({ type: "q", q })));
+    setIdx(0);
+    setScore({ right: 0, total: 0 });
+    setSessionMisses([]);
+    setReviewMode(true);
+  }
 
   async function start() {
     // Questions the user missed earlier and that are due again come first.
@@ -53,6 +73,8 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
     setSteps(interleave<Step, Step>(qs.map((q) => ({ type: "q", q })), exercises.map((item) => ({ type: "x", item })), 3));
     setIdx(0);
     setScore({ right: 0, total: 0 });
+    setSessionMisses([]);
+    setReviewMode(false);
   }
 
   async function generate() {
@@ -79,6 +101,24 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
   if (!steps) {
     return (
       <div className="space-y-5">
+        {missedQs.length > 0 && (
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-4">
+            <p className="font-medium">
+              <Gloss ja="復習" />：前回間違えた問題 {missedQs.length}問
+            </p>
+            <ul className="mt-1 list-disc pl-5 text-sm text-slate-700">
+              {missedQs.slice(0, 5).map((q) => (
+                <li key={q.id}>
+                  {q.area}・{q.stem.slice(0, 36)}…
+                </li>
+              ))}
+              {missedQs.length > 5 && <li>ほか{missedQs.length - 5}問</li>}
+            </ul>
+            <button type="button" onClick={() => startReview(missedQs)} className="mt-3 rounded-xl bg-rose-700 px-4 py-2 font-medium text-white">
+              間違えた問題を解き直す（{missedQs.length}問・選択肢は並べ替え）
+            </button>
+          </div>
+        )}
         <div>
           <p className="mb-2 font-medium">
             <Gloss ja="分野" />
@@ -126,12 +166,33 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
     return (
       <div className="rounded-2xl border border-slate-200 bg-white p-6">
         <p className="text-xl font-semibold">
-          {score.right} / {score.total} 問正解
+          {score.right} / {score.total} 問正解{reviewMode && "（解き直し）"}
         </p>
-        <p className="mt-2 text-slate-600">間違えた問題は、日をおいてまた出題されます。</p>
-        <button type="button" onClick={() => setSteps(null)} className="mt-4 rounded-xl bg-sky-700 px-4 py-2 text-white">
-          もう一度
-        </button>
+        {sessionMisses.length > 0 ? (
+          <>
+            <p className="mt-3 font-medium">間違えた問題</p>
+            <ul className="mt-1 list-disc pl-5 text-sm text-slate-700">
+              {sessionMisses.map((q) => (
+                <li key={q.id}>
+                  {q.area}・{q.stem.slice(0, 40)}…
+                </li>
+              ))}
+            </ul>
+            <p className="mt-2 text-sm text-slate-600">選択肢の順番を変えて、今すぐ解き直せます。次回以降のセッションでも優先して出題されます。</p>
+          </>
+        ) : (
+          <p className="mt-2 text-slate-600">全問正解です。</p>
+        )}
+        <div className="mt-4 flex flex-wrap gap-3">
+          {sessionMisses.length > 0 && (
+            <button type="button" onClick={() => startReview(sessionMisses)} className="rounded-xl bg-rose-700 px-4 py-2 font-medium text-white">
+              間違えた{sessionMisses.length}問を解き直す
+            </button>
+          )}
+          <button type="button" onClick={() => setSteps(null)} className="rounded-xl bg-sky-700 px-4 py-2 text-white">
+            メニューへ
+          </button>
+        </div>
       </div>
     );
   }
@@ -148,7 +209,10 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
           key={step.q.id + idx}
           q={step.q}
           timed={timed}
-          onAnswered={(ok) => setScore((s) => ({ right: s.right + (ok ? 1 : 0), total: s.total + 1 }))}
+          onAnswered={(ok) => {
+            setScore((s) => ({ right: s.right + (ok ? 1 : 0), total: s.total + 1 }));
+            if (!ok) setSessionMisses((m) => (m.some((x) => x.id === step.q.id) ? m : [...m, step.q]));
+          }}
           onNext={next}
         />
       )}
@@ -158,6 +222,8 @@ export function DrillRunner({ seedDrills }: { seedDrills: DrillQuestion[] }) {
 
 function Question({ q, timed, onAnswered, onNext }: { q: DrillQuestion; timed: boolean; onAnswered: (ok: boolean) => void; onNext: () => void }) {
   const need = q.answer.length;
+  // order[displayPos] = original option index. `selected` always holds original indices.
+  const [order] = useState(() => shuffledOrder(q.options.length));
   const [selected, setSelected] = useState<number[]>([]);
   const [done, setDone] = useState<boolean | null>(null);
   const [left, setLeft] = useState<number>(SECONDS_PER_ITEM[q.kind]);
@@ -166,8 +232,10 @@ function Question({ q, timed, onAnswered, onNext }: { q: DrillQuestion; timed: b
     if (done !== null) return;
     const ok = gradeDrill(q, sel);
     setDone(ok);
+    setSelected(sel);
     onAnswered(ok);
-    void recordAttempt(`drill:${q.id}`, "drill", ok ? "correct" : "wrong", sel.map((i) => OPTION_LABELS[i]).join(","));
+    // Stored with the original a–e labels, as before shuffling existed.
+    void recordAttempt(`drill:${q.id}`, "drill", ok ? "correct" : "wrong", [...sel].sort().map((i) => OPTION_LABELS[i]).join(","));
   }
 
   useEffect(() => {
@@ -181,11 +249,13 @@ function Question({ q, timed, onAnswered, onNext }: { q: DrillQuestion; timed: b
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [timed, left, done]);
 
-  function toggle(i: number) {
+  function toggle(orig: number) {
     if (done !== null) return;
-    if (need === 1) return submit([i]);
-    setSelected((s) => (s.includes(i) ? s.filter((x) => x !== i) : s.length < need ? [...s, i] : s));
+    if (need === 1) return submit([orig]);
+    setSelected((s) => (s.includes(orig) ? s.filter((x) => x !== orig) : s.length < need ? [...s, orig] : s));
   }
+
+  const notes = q.optionNotesJa;
 
   return (
     <motion.section initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="rounded-2xl border border-slate-200 bg-white p-5">
@@ -197,10 +267,16 @@ function Question({ q, timed, onAnswered, onNext }: { q: DrillQuestion; timed: b
         {timed && done === null && <span className={`font-mono text-sm ${left <= 10 ? "text-rose-600" : ""}`}>{left}s</span>}
       </div>
       <p className="leading-relaxed">{q.stem}</p>
+      {done !== null && (
+        <p className={`mt-4 rounded-xl px-4 py-2 font-semibold ${done ? "bg-emerald-50" : "bg-rose-50"}`} data-testid="verdict">
+          {done ? "◯ 正解" : "✕ 不正解"}　<Gloss ja="正解" />：{displayLabels(order, q.answer).join("、")}
+          {!done && <span className="font-normal">　あなたの解答：{selected.length ? displayLabels(order, selected).join("、") : "なし（時間切れ）"}</span>}
+        </p>
+      )}
       <ol className="mt-4 space-y-2">
-        {q.options.map((o, i) => {
-          const isAns = q.answer.includes(i);
-          const picked = selected.includes(i);
+        {order.map((orig, pos) => {
+          const isAns = q.answer.includes(orig);
+          const picked = selected.includes(orig);
           const cls =
             done === null
               ? picked
@@ -209,13 +285,20 @@ function Question({ q, timed, onAnswered, onNext }: { q: DrillQuestion; timed: b
               : isAns
                 ? "border-emerald-400 bg-emerald-50"
                 : picked
-                  ? "border-rose-300 bg-rose-50"
-                  : "border-slate-200 opacity-70";
+                  ? "border-rose-400 bg-rose-50"
+                  : "border-slate-200";
           return (
-            <li key={i}>
-              <button type="button" onClick={() => toggle(i)} className={`w-full rounded-xl border px-3 py-2 text-left ${cls}`}>
-                <span className="mr-2 font-mono">{OPTION_LABELS[i]}</span>
-                {o}
+            <li key={orig} data-orig={orig}>
+              <button type="button" onClick={() => toggle(orig)} disabled={done !== null} className={`w-full rounded-xl border px-3 py-2 text-left ${cls}`}>
+                <span className="mr-2 font-mono">{OPTION_LABELS[pos]}</span>
+                {q.options[orig]}
+                {done !== null && isAns && <span className="ml-2 text-xs font-semibold text-emerald-700">正解</span>}
+                {done !== null && picked && !isAns && <span className="ml-2 text-xs font-semibold text-rose-700">あなたの選択</span>}
+                {done !== null && notes && (
+                  <span className={`mt-1 block text-sm leading-relaxed ${picked || isAns ? "text-slate-800" : "text-slate-600"}`} data-testid="option-note">
+                    {notes[orig]}
+                  </span>
+                )}
               </button>
             </li>
           );
@@ -227,14 +310,29 @@ function Question({ q, timed, onAnswered, onNext }: { q: DrillQuestion; timed: b
         </button>
       )}
       {done !== null && (
-        <div className={`mt-4 rounded-xl p-4 ${done ? "bg-emerald-50" : "bg-rose-50"}`}>
-          <p className="font-semibold">
-            {done ? "◯ 正解" : "✕ 不正解"}　<Gloss ja="正解" />：{q.answer.map((i) => OPTION_LABELS[i]).join("、")}
-          </p>
-          <p className="mt-2 text-sm leading-relaxed">
+        <div className="mt-4 rounded-xl bg-slate-50 p-4">
+          {q.pivotJa && (
+            <p className="mb-2 text-sm leading-relaxed" data-testid="pivot">
+              <span className="font-semibold">判断の分かれ目：</span>
+              {q.pivotJa}
+            </p>
+          )}
+          <p className="text-sm leading-relaxed">
             <Gloss ja="解説" />：{q.explanationJa}
           </p>
           <EnNote>{q.notesEn}</EnNote>
+          {q.sources && q.sources.length > 0 && (
+            <ul className="mt-2 space-y-0.5 text-xs text-slate-500">
+              {q.sources.map((s) => (
+                <li key={s.url}>
+                  出典：
+                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline">
+                    {s.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
           <button type="button" onClick={onNext} className="mt-3 rounded-lg bg-slate-800 px-4 py-1.5 text-sm text-white">
             次へ
           </button>

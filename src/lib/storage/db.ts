@@ -88,6 +88,19 @@ export async function dueDrillIds(limit: number, now = Date.now()): Promise<stri
   return pickDue(states, now, limit).map((s) => s.itemId.slice("drill:".length));
 }
 
+/**
+ * Drill ids whose most recent attempt was wrong, most recent first. Read
+ * from stored review state, so the list survives a reload and does not wait
+ * for the item to fall due.
+ */
+export async function missedDrillIds(): Promise<string[]> {
+  const states = await (await db()).getAll("reviews");
+  return states
+    .filter((s) => s.itemId.startsWith("drill:") && s.lastVerdict === "wrong")
+    .sort((a, b) => b.updatedAt - a.updatedAt)
+    .map((s) => s.itemId.slice("drill:".length));
+}
+
 export async function saveInterview(v: KokushiDB["interviews"]["value"]) {
   return (await db()).add("interviews", v);
 }

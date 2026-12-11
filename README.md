@@ -11,7 +11,7 @@ The app uses no flashcard decks. You take a history from a simulated patient, an
 | Module | State |
 |---|---|
 | 1. 問診 voice trainer | MVP |
-| 3. 国試-style drills | MVP: 20 original seed items covering all 16 areas, timed mode, and Claude-generated items |
+| 3. 国試-style drills | MVP: 24 original seed items covering all 16 areas (a 5-item くも膜下出血 variant set in 神経 with per-option notes and sources), shuffled options, a 復習 list of missed items, timed mode, and model-generated items |
 | 4. Micro-exercises | MVP: five exercise types on a hidden spacing schedule, mixed into sessions |
 | 2. 診察 trainer (animated body, heart and lung audio) | Not started. The interview has a text-only exam panel for now |
 | 5. Images (ECG, CXR, CT, endoscopy, skin) | Not started. The schema already holds attribution for Commons images and ids for SVG schematics |
