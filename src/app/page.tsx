@@ -55,7 +55,7 @@ export default function Home() {
           <StaggerItem key={m.href}>
             <Link href={m.href} className="block h-full rounded-2xl border border-slate-200 bg-white/90 p-5 shadow-sm transition hover:border-sky-400 hover:shadow-md">
               <h2 className="text-lg font-semibold text-sky-800">
-                <Gloss ja={m.title} en={m.en} />
+                <Gloss ja={m.title} en={m.en} plain />
               </h2>
               <p className="mt-2 text-sm text-slate-600">{m.body}</p>
             </Link>

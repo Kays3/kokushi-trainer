@@ -336,7 +336,7 @@ function InterviewSession({ c, onExit }: { c: Case; onExit: () => void }) {
             onClick={finish}
             className="mt-3 w-full rounded-xl bg-slate-800 px-4 py-2 font-medium text-white disabled:opacity-40"
           >
-            終了して<Gloss ja="振り返り" />
+            終了して<Gloss ja="振り返り" plain />
           </button>
           <button type="button" onClick={onExit} className="mt-2 w-full text-sm text-slate-500 hover:underline">
             患者を選び直す

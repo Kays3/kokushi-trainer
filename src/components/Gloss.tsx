@@ -22,12 +22,24 @@ export function useGlossAll() {
 /**
  * Japanese text with an English gloss on demand: tap the term, or turn
  * on "EN" in the header to show every gloss.
+ *
+ * Inside a button or link, pass `plain`: the term then renders as a span
+ * (a nested <button> is invalid HTML and breaks hydration). The gloss
+ * still shows when EN is on, and as a tooltip.
  */
-export function Gloss({ ja, en, className }: { ja: string; en?: string; className?: string }) {
+export function Gloss({ ja, en, className, plain }: { ja: string; en?: string; className?: string; plain?: boolean }) {
   const { all } = useContext(GlossCtx);
   const [open, setOpen] = useState(false);
   const text = en ?? gloss(ja);
   if (!text) return <span className={className}>{ja}</span>;
+  if (plain) {
+    return (
+      <span className={`inline-flex flex-col items-start ${className ?? ""}`} title={text}>
+        <span>{ja}</span>
+        {all && <span className="text-xs font-normal opacity-70">{text}</span>}
+      </span>
+    );
+  }
   const show = all || open;
   return (
     <button
