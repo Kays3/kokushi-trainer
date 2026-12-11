@@ -140,6 +140,16 @@ The tests cover the case schema (including the leakage checks), the drill schema
 - The seed drill bank is small (20 items). Generated items are validated for structure, not for medical accuracy. Read them critically.
 - The exam panel is text only until module 2 is built.
 
+## Artwork
+
+The decorative images are cropped, compressed copies of plates from 『解体新書』 (Sugita Genpaku, Maeno Ryōtaku and others, 1774). The work is in the public domain. Each image's caption in the app links to its Wikimedia Commons file page, and `src/lib/art.ts` records the same source:
+
+- 筋篇図 (home page): [File:Chiikigakusaga_kaitaishinsho1-0032.jpg](https://commons.wikimedia.org/wiki/File:Chiikigakusaga_kaitaishinsho1-0032.jpg)
+- 「解體圖」 from the frontispiece by Odano Naotake (header and drills): [File:KaitaiShinsho-Frontispiece.jpg](https://commons.wikimedia.org/wiki/File:KaitaiShinsho-Frontispiece.jpg)
+- A text page used as a faint texture (drills): [File:Kaitaishinsho2-0038.jpg](https://commons.wikimedia.org/wiki/File:Kaitaishinsho2-0038.jpg)
+
+Animations use `motion` and follow the operating system's reduce-motion setting.
+
 ## License
 
 MIT. Seed cases and drill items are original content released under the same license.
