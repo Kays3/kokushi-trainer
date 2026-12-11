@@ -1,0 +1,216 @@
+[
+  {
+    "id": "cv-inferior-culprit",
+    "area": "循環器",
+    "kind": "臨床",
+    "stem": "62歳の男性。40分持続する前胸部の圧迫感を主訴に救急搬送された。冷汗を認める。脈拍48/分、整。血圧96/58mmHg。心電図でⅡ、Ⅲ、aVF誘導にST上昇、Ⅰ、aVL誘導にST低下を認める。責任冠動脈として最も考えられるのはどれか。",
+    "options": ["左主幹部", "左前下行枝", "左回旋枝の対角枝領域", "右冠動脈", "第1対角枝"],
+    "answer": [3],
+    "explanationJa": "下壁誘導（Ⅱ・Ⅲ・aVF）のST上昇は下壁梗塞を示す。下壁は多くの場合右冠動脈が灌流し、洞結節・房室結節枝も右冠動脈から出ることが多いため、徐脈を伴いやすい。",
+    "notesEn": "Inferior leads → inferior wall → RCA in most (right-dominant) patients. Bradycardia/AV block fits RCA supply to the SA and AV nodes. Check V4R for RV involvement.",
+    "relatedCaseId": "inferior-stemi"
+  },
+  {
+    "id": "cv-rv-infarct-nitrate",
+    "area": "循環器",
+    "kind": "臨床",
+    "stem": "70歳の男性。急性下壁心筋梗塞で搬送された。血圧84/50mmHg。頸静脈怒張を認めるが、肺野に副雑音は聴取しない。右側胸部誘導V4RでST上昇を認める。この時点で避けるべき対応はどれか。",
+    "options": ["細胞外液の輸液", "硝酸薬の舌下投与", "アスピリンの咀嚼投与", "緊急冠動脈造影", "低酸素血症があれば酸素投与"],
+    "answer": [1],
+    "explanationJa": "右室梗塞では右室の前負荷依存性が高く、硝酸薬やモルヒネによる静脈拡張で急激な血圧低下をきたす。低血圧・頸静脈怒張・清明な肺野は右室梗塞の三徴であり、治療の基本は輸液による前負荷の維持と早期再灌流である。",
+    "notesEn": "RV infarct: hypotension + raised JVP + clear lungs. Preload-dependent, so avoid nitrates/morphine/diuretics; give fluids and reperfuse.",
+    "relatedCaseId": "inferior-stemi"
+  },
+  {
+    "id": "cv-as-pulse",
+    "area": "循環器",
+    "kind": "一般",
+    "stem": "大動脈弁狭窄症で認められる所見はどれか。",
+    "options": ["脈圧の増大", "遅脈", "心尖部の拡張期ランブル", "僧帽弁開放音", "Quincke徴候"],
+    "answer": [1],
+    "explanationJa": "大動脈弁狭窄症では左室からの駆出が妨げられ、立ち上がりが遅く小さい脈（小脈・遅脈）となる。脈圧増大とQuincke徴候は大動脈弁閉鎖不全症、拡張期ランブルと開放音は僧帽弁狭窄症の所見である。",
+    "notesEn": "AS: pulsus parvus et tardus, crescendo-decrescendo systolic murmur radiating to the carotids. Wide pulse pressure/Quincke = AR; opening snap + diastolic rumble = MS."
+  },
+  {
+    "id": "resp-adrop-items",
+    "area": "呼吸器",
+    "kind": "一般",
+    "stem": "市中肺炎の重症度分類（A-DROP）の評価項目に含まれないのはどれか。",
+    "options": ["年齢", "BUN", "SpO2", "意識障害", "体温"],
+    "answer": [4],
+    "explanationJa": "A-DROPは Age（男性70歳以上・女性75歳以上）、Dehydration（BUN 21mg/dL以上または脱水）、Respiration（SpO2 90%以下またはPaO2 60Torr以下）、Orientation（意識障害）、Pressure（収縮期血圧90mmHg以下）の5項目で、体温は含まれない。",
+    "notesEn": "A-DROP is the Japanese counterpart of CURB-65. Temperature is not scored in either.",
+    "relatedCaseId": "cap-adrop"
+  },
+  {
+    "id": "resp-gram-positive-diplococci",
+    "area": "呼吸器",
+    "kind": "臨床",
+    "stem": "75歳の男性。悪寒戦慄を伴う発熱と鉄さび色の痰を主訴に来院した。胸部X線で右下肺野に気管支透亮像を伴う浸潤影を認める。喀痰グラム染色でグラム陽性の双球菌が多数みられ、好中球による貪食像を認める。原因菌として最も考えられるのはどれか。",
+    "options": ["肺炎球菌", "インフルエンザ菌", "モラクセラ・カタラーリス", "肺炎桿菌", "レジオネラ"],
+    "answer": [0],
+    "explanationJa": "グラム陽性双球菌（ランセット型）は肺炎球菌である。インフルエンザ菌はグラム陰性短桿菌、モラクセラはグラム陰性双球菌、肺炎桿菌はグラム陰性桿菌、レジオネラはグラム染色で染まりにくい。尿中抗原も迅速診断に有用である。",
+    "notesEn": "Lancet-shaped gram-positive diplococci = S. pneumoniae. Urinary antigen tests exist for pneumococcus and Legionella serogroup 1.",
+    "relatedCaseId": "cap-adrop"
+  },
+  {
+    "id": "gi-alvarado",
+    "area": "消化器",
+    "kind": "一般",
+    "stem": "急性虫垂炎のAlvaradoスコアに含まれないのはどれか。",
+    "options": ["右下腹部への疼痛の移動", "食欲不振", "反跳痛", "白血球増多", "下痢"],
+    "answer": [4],
+    "explanationJa": "Alvaradoスコアは、疼痛の移動、食欲不振、悪心・嘔吐、右下腹部圧痛、反跳痛、発熱、白血球増多、好中球の左方移動の8項目からなる。下痢は含まれない。",
+    "notesEn": "MANTRELS: Migration, Anorexia, Nausea/vomiting, Tenderness RLQ, Rebound, Elevated temp, Leukocytosis, Shift to the left.",
+    "relatedCaseId": "appendicitis"
+  },
+  {
+    "id": "gi-hp-first-line",
+    "area": "消化器",
+    "kind": "一般",
+    "stem": "わが国の Helicobacter pylori 一次除菌療法で用いられる組み合わせはどれか。",
+    "options": [
+      "カリウムイオン競合型アシッドブロッカー＋アモキシシリン＋クラリスロマイシン",
+      "カリウムイオン競合型アシッドブロッカー＋アモキシシリン＋メトロニダゾール",
+      "H2受容体拮抗薬＋ミノサイクリン",
+      "アモキシシリン単剤",
+      "プロトンポンプ阻害薬＋副腎皮質ステロイド"
+    ],
+    "answer": [0],
+    "explanationJa": "一次除菌は酸分泌抑制薬（P-CABまたはPPI）＋アモキシシリン＋クラリスロマイシンの3剤を7日間用いる。クラリスロマイシンをメトロニダゾールに替えたものが二次除菌である。",
+    "notesEn": "Japan: first-line = vonoprazan (or PPI) + amoxicillin + clarithromycin × 7 days; second-line swaps in metronidazole."
+  },
+  {
+    "id": "hbp-charcot",
+    "area": "肝胆膵",
+    "kind": "臨床",
+    "stem": "72歳の女性。悪寒を伴う発熱と右上腹部痛を主訴に来院した。体温39.0℃。眼球結膜に黄染を認める。血液所見：白血球15,200/μL、総ビリルビン4.2mg/dL、ALP 820U/L、γ-GT 410U/L。腹部超音波で総胆管の拡張と総胆管内に音響陰影を伴う高エコー像を認める。最も考えられるのはどれか。",
+    "options": ["急性胆管炎", "急性胆嚢炎", "急性膵炎", "急性肝炎", "膵頭部癌"],
+    "answer": [0],
+    "explanationJa": "発熱・黄疸・右上腹部痛（Charcotの三徴）と総胆管結石による胆管拡張から急性胆管炎と診断する。治療は抗菌薬に加え、重症度に応じた早期の胆道ドレナージ（ERCPなど）である。",
+    "notesEn": "Charcot triad (fever, jaundice, RUQ pain) + CBD stone = ascending cholangitis. Reynolds pentad adds shock and confusion. Treat with antibiotics and biliary drainage.",
+    "relatedCaseId": "acute-cholecystitis"
+  },
+  {
+    "id": "renal-nephrotic-criteria",
+    "area": "腎・泌尿器",
+    "kind": "一般",
+    "stem": "成人ネフローゼ症候群の診断に必須の項目はどれか。2つ選べ。",
+    "options": ["浮腫", "脂質異常症", "蛋白尿 3.5g/日以上", "血清アルブミン 3.0g/dL以下", "顕微鏡的血尿"],
+    "answer": [2, 3],
+    "explanationJa": "わが国の成人ネフローゼ症候群の診断基準では、蛋白尿3.5g/日以上の持続と低アルブミン血症（3.0g/dL以下）が必須条件であり、浮腫と脂質異常症は参考所見である。",
+    "notesEn": "Japanese criteria: proteinuria ≥3.5 g/day and albumin ≤3.0 g/dL are mandatory; edema and dyslipidemia are supportive only."
+  },
+  {
+    "id": "endo-dka-first",
+    "area": "内分泌・代謝",
+    "kind": "臨床",
+    "stem": "19歳の女性。2日前からの嘔吐と腹痛を主訴に来院した。1型糖尿病でインスリン治療中だが、食事がとれないため2日間インスリンを自己中断していた。深く大きな呼吸を認める。血糖486mg/dL、動脈血pH 7.12、HCO3- 8mEq/L、尿ケトン体3+。まず行うべき治療はどれか。",
+    "options": ["生理食塩液の輸液", "炭酸水素ナトリウムの急速静注", "経口血糖降下薬の投与", "50%ブドウ糖液の静注", "ループ利尿薬の静注"],
+    "answer": [0],
+    "explanationJa": "糖尿病ケトアシドーシスでは高度の脱水があるため、まず生理食塩液による十分な輸液を行い、続いて速効型インスリンの持続静注を開始する。インスリン開始前に血清Kを確認し、低ければ補充する。重炭酸の投与は通常行わない。",
+    "notesEn": "DKA: isotonic saline first, then insulin infusion once K ≥3.3. Bicarbonate is generally not used. Sick-day rules: never stop basal insulin."
+  },
+  {
+    "id": "heme-ida-tibc",
+    "area": "血液",
+    "kind": "一般",
+    "stem": "鉄欠乏性貧血で上昇するのはどれか。",
+    "options": ["血清鉄", "血清フェリチン", "総鉄結合能（TIBC）", "平均赤血球容積（MCV）", "平均赤血球ヘモグロビン濃度（MCHC）"],
+    "answer": [2],
+    "explanationJa": "鉄欠乏ではトランスフェリンが増加するため総鉄結合能（TIBC）が上昇する。血清鉄・フェリチン・MCV・MCHCは低下する。慢性炎症に伴う貧血ではTIBCは低下し、フェリチンは正常〜高値となる点で区別する。",
+    "notesEn": "Iron deficiency: ↓iron, ↓ferritin, ↑TIBC. Anemia of chronic disease: ↓iron, ↓TIBC, normal/↑ferritin.",
+    "relatedCaseId": "iron-deficiency-anemia"
+  },
+  {
+    "id": "neuro-thunderclap-ct",
+    "area": "神経",
+    "kind": "臨床",
+    "stem": "55歳の女性。1時間前に突然発症した激しい頭痛と嘔吐を主訴に救急搬送された。意識はやや傾眠で、項部硬直を認める。明らかな麻痺はない。まず行うべき検査はどれか。",
+    "options": ["頭部単純CT", "脳波", "腰椎穿刺", "脳血管造影", "頸動脈超音波"],
+    "answer": [0],
+    "explanationJa": "雷鳴頭痛ではくも膜下出血を第一に疑い、まず頭部単純CTを行う。CTで診断できない場合に腰椎穿刺を考慮する。頭蓋内圧亢進やCT未施行での腰椎穿刺は危険であり、最初の検査としては行わない。",
+    "notesEn": "Thunderclap headache → non-contrast head CT first; LP only if CT is negative and suspicion persists.",
+    "relatedCaseId": "subarachnoid-hemorrhage"
+  },
+  {
+    "id": "id-airborne",
+    "area": "感染症",
+    "kind": "一般",
+    "stem": "空気感染するのはどれか。2つ選べ。",
+    "options": ["麻疹", "インフルエンザ", "水痘", "風疹", "百日咳"],
+    "answer": [0, 2],
+    "explanationJa": "空気感染（飛沫核感染）する代表的な疾患は結核・麻疹・水痘である。インフルエンザ・風疹・百日咳は主に飛沫感染する。空気感染対策として陰圧個室とN95マスクを用いる。",
+    "notesEn": "Airborne: TB, measles, varicella (incl. disseminated zoster). Use a negative-pressure room and N95."
+  },
+  {
+    "id": "collagen-sle-antibody",
+    "area": "膠原病",
+    "kind": "臨床",
+    "stem": "24歳の女性。1か月前からの両手指の関節痛と顔面の紅斑を主訴に来院した。両頬に鼻背をまたぐ紅斑を認める。尿蛋白2+。白血球3,200/μL、血小板9.8万/μL、補体C3低値。診断に最も特異度が高い自己抗体はどれか。",
+    "options": ["抗核抗体", "抗二本鎖DNA抗体", "リウマトイド因子", "抗CCP抗体", "抗セントロメア抗体"],
+    "answer": [1],
+    "explanationJa": "全身性エリテマトーデスでは抗核抗体の感度は高いが特異度は低い。抗二本鎖DNA抗体と抗Sm抗体は特異度が高く、抗二本鎖DNA抗体は疾患活動性やループス腎炎とも相関する。",
+    "notesEn": "SLE: ANA is sensitive, not specific. Anti-dsDNA and anti-Sm are specific; anti-dsDNA tracks activity and nephritis, with low complement."
+  },
+  {
+    "id": "peds-kawasaki",
+    "area": "小児",
+    "kind": "一般",
+    "stem": "川崎病の主要症状に含まれないのはどれか。",
+    "options": ["発熱", "両側眼球結膜の充血", "口唇の紅潮といちご舌", "頸部リンパ節腫脹", "眼脂を伴う化膿性結膜炎"],
+    "answer": [4],
+    "explanationJa": "川崎病の結膜充血は眼脂を伴わない（非化膿性）のが特徴である。主要症状は発熱、両側眼球結膜の充血、口唇・口腔所見、不定形発疹、四肢末端の変化、非化膿性頸部リンパ節腫脹の6つである。",
+    "notesEn": "Kawasaki conjunctivitis is non-exudative and limbus-sparing. Purulent discharge argues for another diagnosis (e.g. adenovirus)."
+  },
+  {
+    "id": "obgyn-pih-contraindicated",
+    "area": "産婦人科",
+    "kind": "臨床",
+    "stem": "32歳の初産婦。妊娠34週。頭痛を主訴に来院した。血圧168/112mmHg、尿蛋白2+。妊娠高血圧腎症と診断された。降圧薬として使用すべきでないのはどれか。",
+    "options": ["ニフェジピン", "ラベタロール", "ヒドララジン", "メチルドパ", "エナラプリル"],
+    "answer": [4],
+    "explanationJa": "ACE阻害薬とアンジオテンシンⅡ受容体拮抗薬は胎児の腎障害や羊水過少をきたすため、妊娠中は禁忌である。妊娠中の降圧にはメチルドパ、ラベタロール、ヒドララジン、ニフェジピン（妊娠20週以降）を用いる。",
+    "notesEn": "ACE inhibitors/ARBs are fetotoxic (renal dysgenesis, oligohydramnios). Use labetalol, methyldopa, hydralazine or nifedipine."
+  },
+  {
+    "id": "psych-nms",
+    "area": "精神",
+    "kind": "臨床",
+    "stem": "40歳の男性。統合失調症で通院中である。1週間前にハロペリドールが増量された。2日前から38.9℃の発熱、発汗、四肢の筋強剛、意識の混濁が出現した。血清CK 12,400U/L。最も考えられるのはどれか。",
+    "options": ["悪性症候群", "セロトニン症候群", "遅発性ジスキネジア", "アカシジア", "熱中症"],
+    "answer": [0],
+    "explanationJa": "抗精神病薬の開始・増量後の高熱、筋強剛、意識障害、自律神経症状、CK上昇は悪性症候群である。原因薬を中止し、輸液・冷却を行い、ダントロレンやブロモクリプチンを用いる。セロトニン症候群はミオクローヌスや反射亢進が目立ち、発症がより急である。",
+    "notesEn": "NMS: lead-pipe rigidity, hyperthermia, altered mental status, autonomic instability, very high CK; develops over days. Serotonin syndrome: clonus/hyperreflexia, hours."
+  },
+  {
+    "id": "er-anaphylaxis",
+    "area": "救急",
+    "kind": "臨床",
+    "stem": "30歳の女性。昼食にエビを食べた20分後から全身のじんま疹、喘鳴、呼吸困難が出現した。血圧78/44mmHg、SpO2 90%（室内気）。最初に行うべき治療はどれか。",
+    "options": ["アドレナリンの筋肉内注射", "抗ヒスタミン薬の静注", "副腎皮質ステロイドの静注", "アドレナリン1mgの急速静注", "経過観察"],
+    "answer": [0],
+    "explanationJa": "アナフィラキシーの第一選択はアドレナリン0.01mg/kg（成人最大0.5mg）の大腿前外側への筋注である。抗ヒスタミン薬とステロイドは補助治療にとどまる。心停止でない患者へのアドレナリン1mg急速静注は不整脈の危険があり行わない。",
+    "notesEn": "Anaphylaxis: IM epinephrine 0.01 mg/kg (max 0.5 mg) to the anterolateral thigh; repeat in 5–15 min. Antihistamines/steroids are adjuncts."
+  },
+  {
+    "id": "ph-ijoushi",
+    "area": "公衆衛生・医事法規",
+    "kind": "一般",
+    "stem": "医師法に基づき、医師が死体を検案して異状があると認めたときの届出先はどれか。",
+    "options": ["保健所長", "市町村長", "所轄警察署", "都道府県知事", "厚生労働大臣"],
+    "answer": [2],
+    "explanationJa": "医師法第21条により、医師は死体または妊娠4か月以上の死産児を検案して異状があると認めたときは、24時間以内に所轄警察署に届け出なければならない。",
+    "notesEn": "Medical Practitioners' Act Art. 21: report an abnormal death to the local police within 24 hours. No direct US equivalent; closest is the medical examiner referral."
+  },
+  {
+    "id": "minor-angle-closure",
+    "area": "マイナー",
+    "kind": "臨床",
+    "stem": "68歳の女性。夕方から右眼の激しい眼痛、頭痛、嘔吐、霧視が出現した。右眼は結膜充血、角膜浮腫、中等度散瞳を認め、対光反射は消失している。眼圧は右58mmHg。この患者に行うべきでないのはどれか。",
+    "options": ["ピロカルピン点眼", "D-マンニトールの点滴静注", "アセタゾラミドの投与", "レーザー虹彩切開術", "アトロピン点眼"],
+    "answer": [4],
+    "explanationJa": "急性原発閉塞隅角緑内障の発作では、散瞳薬（アトロピン）は隅角をさらに閉塞させるため禁忌である。縮瞳薬、高浸透圧薬、炭酸脱水酵素阻害薬で眼圧を下げ、レーザー虹彩切開術などの根治治療を行う。",
+    "notesEn": "Acute angle-closure: mid-dilated fixed pupil, corneal edema, IOP very high. Never dilate. Lower IOP (pilocarpine, mannitol, acetazolamide), then laser iridotomy."
+  }
+]

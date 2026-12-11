@@ -1,0 +1,109 @@
+{
+  "id": "cap-adrop",
+  "area": "呼吸器",
+  "chiefComplaint": { "ja": "発熱・咳", "en": "fever and cough" },
+  "hiddenDiagnosis": {
+    "ja": "市中肺炎（肺炎球菌性、A-DROP 3点・重症）",
+    "en": "community-acquired pneumococcal pneumonia (A-DROP 3, severe)",
+    "accepted": ["市中肺炎", "肺炎", "肺炎球菌性肺炎", "細菌性肺炎", "大葉性肺炎", "pneumonia", "community-acquired pneumonia", "CAP"]
+  },
+  "persona": {
+    "age": 78,
+    "sex": "男性",
+    "occupation": "元大工（無職）",
+    "speechStyle": "関西弁の高齢男性。ゆっくり話し、ときどき咳きこんで言葉が途切れる。",
+    "openingLine": "おとといから熱が出てな、咳もひどうて……息がしんどいんですわ。",
+    "demeanor": "肩で息をしている。ややぐったりしているが受け答えはできる。"
+  },
+  "history": {
+    "onset": "おとといの昼ごろ、急に寒気がしてガタガタ震えてな、そのあと熱が出ましてん。",
+    "duration": "もう2日、熱と咳が続いてます。",
+    "character": "痰がからむ咳ですわ。痰は茶色っぽい、さびたような色です。",
+    "location": "息を吸うと右の胸の下のほうがチクッと痛みます。",
+    "radiation": "痛みはほかには広がりません。",
+    "severity": "熱は家で測ったら39度ちょっとありました。歩くと息が切れて、トイレに行くのもしんどいです。",
+    "timing": "だんだん悪うなってます。きのうからはご飯もあんまり食べてません。",
+    "aggravating": "深く息を吸うたり咳をしたりすると、右の胸が痛みます。",
+    "relieving": "横になってじっとしてたら少しましです。",
+    "associated": "寒気、だるさ。水もあんまり飲めてへんので、おしっこが少ないです。",
+    "negatives": "足のむくみはないです。下痢もないです。血の混じった痰は出てません。",
+    "medications": "血圧の薬と、前立腺の薬を飲んでます。",
+    "allergies": "ペニシリンで何かあったことはないです。アレルギーは特にないです。",
+    "pastHistory": "高血圧と前立腺肥大です。肺炎球菌のワクチンは打ったかどうか覚えてません。",
+    "familyHistory": "特にありません。",
+    "social": "タバコは60歳でやめました。それまで一日20本くらい吸うてました。酒は晩酌に少し。家内と二人で住んでます。最近入院したことはないです。"
+  },
+  "vitals": {
+    "temperature": 39.1,
+    "heartRate": 108,
+    "systolic": 112,
+    "diastolic": 68,
+    "respiratoryRate": 26,
+    "spo2": 89,
+    "consciousness": "清明（JCS 0）"
+  },
+  "examFindings": [
+    { "region": "general", "maneuver": "視診", "ja": "頻呼吸。口腔粘膜は乾燥している。", "en": "Tachypneic; dry oral mucosa.", "key": true },
+    { "region": "chest", "maneuver": "聴診", "site": "右下肺野", "ja": "右下肺野で吸気時に断続性ラ音（coarse crackles）と気管支呼吸音を聴取する。", "en": "Coarse crackles and bronchial breath sounds over the right lower lung field.", "key": true },
+    { "region": "chest", "maneuver": "打診", "site": "右下肺野", "ja": "右下肺野に濁音を認める。", "en": "Dullness to percussion over the right lower lung field.", "key": true },
+    { "region": "chest", "maneuver": "触診", "site": "右下肺野", "ja": "右下肺野で声音振盪が増強している。", "en": "Increased tactile fremitus over the right lower lung field.", "key": true },
+    { "region": "chest", "maneuver": "聴診", "site": "心尖部", "ja": "頻脈、整。心雑音なし。", "en": "Tachycardic, regular, no murmur.", "key": false },
+    { "region": "extremities", "maneuver": "視診", "ja": "下腿浮腫なし。チアノーゼなし。", "en": "No leg edema, no cyanosis.", "key": false }
+  ],
+  "labs": [
+    { "name": "WBC", "value": "16,800", "unit": "/μL", "flag": "H", "key": true },
+    { "name": "CRP", "value": "18.4", "unit": "mg/dL", "flag": "H", "key": true },
+    { "name": "BUN", "value": "28", "unit": "mg/dL", "flag": "H", "key": true },
+    { "name": "Cr", "value": "1.2", "unit": "mg/dL", "flag": "H", "key": false },
+    { "name": "Na", "value": "136", "unit": "mEq/L", "flag": "N", "key": false },
+    { "name": "動脈血ガス PaO2（室内気）", "value": "58", "unit": "Torr", "flag": "L", "key": true },
+    { "name": "尿中肺炎球菌抗原", "value": "陽性", "unit": "", "flag": "H", "key": true },
+    { "name": "喀痰グラム染色", "value": "グラム陽性双球菌、好中球による貪食像あり", "unit": "", "flag": "H", "key": true }
+  ],
+  "imaging": [
+    { "modality": "胸部X線", "ja": "右下肺野に浸潤影、内部に気管支透亮像（air bronchogram）。右横隔膜のシルエットが不明瞭。", "en": "Right lower zone consolidation with air bronchograms; loss of the right hemidiaphragm silhouette.", "key": true, "image": { "kind": "schematic", "id": "cxr-rll-consolidation" } }
+  ],
+  "keyPhrases": [
+    { "ja": "痰は出ますか。どんな色ですか。", "en": "Are you bringing up sputum? What color?", "topic": "character" },
+    { "ja": "寒気や震えはありましたか。", "en": "Did you have chills or shaking?", "topic": "onset" },
+    { "ja": "息苦しさはありますか。どのくらい歩くと苦しくなりますか。", "en": "Are you short of breath? How far can you walk?", "topic": "severity" },
+    { "ja": "水分や食事はとれていますか。", "en": "Are you able to eat and drink?", "topic": "associated" },
+    { "ja": "最近、入院したり抗菌薬を飲んだりしましたか。", "en": "Any recent hospital stay or antibiotics?", "topic": "social" },
+    { "ja": "肺炎球菌のワクチンは打っていますか。", "en": "Have you had the pneumococcal vaccine?", "topic": "pastHistory" }
+  ],
+  "essentialTopics": ["onset", "character", "severity", "associated", "pastHistory", "social", "medications"],
+  "teachingPoints": [
+    { "ja": "A-DROP：年齢（男性70歳以上・女性75歳以上）、脱水（BUN 21mg/dL以上）、呼吸（SpO2 90%以下またはPaO2 60Torr以下）、意識障害、血圧（収縮期90mmHg以下）。", "en": "A-DROP: Age (M≥70, F≥75), Dehydration (BUN ≥21), Respiration (SpO2 ≤90% or PaO2 ≤60), Orientation, Pressure (SBP ≤90)." },
+    { "ja": "本症例は A・D・R の3項目で3点＝重症であり入院治療とする（4〜5点またはショックは超重症でICU）。", "en": "This patient scores 3 (A, D, R) = severe, so admit; 4–5 or shock = very severe, ICU." },
+    { "ja": "鉄さび色の痰、悪寒戦慄を伴う急性発症、グラム陽性双球菌は肺炎球菌を示唆する。", "en": "Rusty sputum, abrupt onset with rigors and gram-positive diplococci point to pneumococcus." },
+    { "ja": "医療・介護関連肺炎との区別のため、最近の入院歴や抗菌薬使用歴を必ず聞く。", "en": "Ask about recent admissions and antibiotics to separate CAP from healthcare-associated pneumonia." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "タンは何色をしていますか。", "natural": "痰はどんな色ですか。", "noteEn": "Simpler and more natural: どんな色ですか." },
+      { "unnatural": "息は苦しいになりますか。", "natural": "息苦しさはありますか。", "noteEn": "Use the noun 息苦しさ with ありますか." },
+      { "unnatural": "ご飯は食べられることができますか。", "natural": "食事はとれていますか。", "noteEn": "Avoid doubling the potential form; 食事がとれる is the clinical phrase." }
+    ],
+    "quickReply": [
+      { "patientLine": "痰がからむ咳が出ます。", "targetTopic": "character", "examples": ["痰はどんな色ですか。", "痰に血が混じることはありますか。"] },
+      { "patientLine": "おとといから熱が続いてます。", "targetTopic": "onset", "examples": ["寒気や震えはありましたか。", "熱は何度くらいありましたか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "右下肺野で吸気時に＿＿を聴取した。", "answer": "断続性ラ音", "alternatives": ["水泡音", "coarse crackles", "だんぞくせいらおん"], "hintEn": "crackles" },
+      { "sentence": "A-DROPのDは＿＿を表し、BUN 21mg/dL以上で該当する。", "answer": "脱水", "alternatives": ["だっすい", "Dehydration"], "hintEn": "dehydration" }
+    ],
+    "explain": [
+      { "term": "肺炎", "plain": "ばい菌が肺の奥に入りこんで、肺が炎症を起こしている状態です。", "keywords": ["肺", "菌", "炎症"] },
+      { "term": "酸素飽和度", "plain": "血液の中にどのくらい酸素が入っているかを、指先で測った数字です。", "keywords": ["酸素", "血", "指"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "78歳男性。2日前からの発熱と咳。SpO2 89%、BUN 28mg/dL、意識清明、血圧112/68mmHg。",
+        "options": ["A-DROP 3点で重症、入院治療", "A-DROP 1点で外来治療", "A-DROP 5点でICU管理", "A-DROP 0点で経過観察"],
+        "answerIndex": 0,
+        "explanationJa": "年齢（A）、脱水（D）、呼吸（R）の3項目が該当し3点、重症として入院治療とする。",
+        "explanationEn": "Age, dehydration and respiration are positive: 3 points, severe, admit."
+      }
+    ]
+  }
+}

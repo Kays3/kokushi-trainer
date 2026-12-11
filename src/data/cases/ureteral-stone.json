@@ -1,0 +1,105 @@
+{
+  "id": "ureteral-stone",
+  "area": "腎・泌尿器",
+  "chiefComplaint": { "ja": "左側腹部痛", "en": "left flank pain" },
+  "hiddenDiagnosis": {
+    "ja": "左尿管結石",
+    "en": "left ureteral stone",
+    "accepted": ["尿管結石", "尿路結石", "左尿管結石", "腎結石", "ureteral stone", "urolithiasis", "kidney stone", "renal colic"]
+  },
+  "persona": {
+    "age": 38,
+    "sex": "男性",
+    "occupation": "会社員（営業）",
+    "speechStyle": "標準語。痛みで落ち着かず、言葉の途中でうめく。",
+    "openingLine": "左の腰のあたりがものすごく痛くて、じっとしていられないんです。",
+    "demeanor": "診察室で立ったり座ったりを繰り返している。冷や汗。"
+  },
+  "history": {
+    "onset": "2時間前、朝の通勤電車の中で突然痛くなりました。",
+    "duration": "2時間くらいです。",
+    "character": "波があって、ぎゅーっと絞られるような痛みが数分ごとに強くなります。",
+    "location": "左の背中の下、腰の横のあたりです。",
+    "radiation": "左の下腹部から、股のつけ根のほうに痛みが走ります。",
+    "severity": "今まででいちばん痛いです。10のうち10です。",
+    "timing": "痛みの波が来たり引いたりします。引いても完全には消えません。",
+    "aggravating": "体勢を変えても関係ないです。どの姿勢でもつらいです。",
+    "relieving": "楽になる姿勢がありません。",
+    "associated": "吐き気があって、さっき1回吐きました。トイレが近い感じがします。",
+    "negatives": "熱はありません。下痢もありません。尿が赤いかどうかは気づきませんでした。",
+    "medications": "ありません。",
+    "allergies": "ありません。",
+    "pastHistory": "特にありません。健診で尿酸値が高いと言われています。",
+    "familyHistory": "父が昔、石を出したことがあると聞いています。",
+    "social": "営業で外回りが多くて、水はあまり飲みません。ビールは毎日2本くらい。タバコは吸いません。"
+  },
+  "vitals": {
+    "temperature": 36.8,
+    "heartRate": 98,
+    "systolic": 148,
+    "diastolic": 88,
+    "respiratoryRate": 20,
+    "spo2": 99,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "general", "maneuver": "視診", "ja": "疼痛のため体動が激しく、じっとしていられない。", "en": "Restless, unable to stay still from pain.", "key": true },
+    { "region": "abdomen", "maneuver": "触診", "ja": "腹部は平坦・軟。圧痛は軽度で、反跳痛・筋性防御なし。", "en": "Soft flat abdomen, mild tenderness, no rebound or guarding.", "key": true },
+    { "region": "abdomen", "maneuver": "打診", "site": "左肋骨脊柱角", "ja": "左肋骨脊柱角（CVA）叩打痛陽性。", "en": "Left costovertebral angle tenderness.", "key": true },
+    { "region": "abdomen", "maneuver": "聴診", "ja": "腸蠕動音正常。腹部血管雑音なし。", "en": "Normal bowel sounds, no abdominal bruit.", "key": false }
+  ],
+  "labs": [
+    { "name": "尿潜血", "value": "3+", "unit": "", "flag": "H", "key": true },
+    { "name": "尿沈渣 赤血球", "value": "30-49", "unit": "/HPF", "flag": "H", "key": true },
+    { "name": "尿沈渣 白血球", "value": "1-4", "unit": "/HPF", "flag": "N", "key": false },
+    { "name": "WBC", "value": "9,800", "unit": "/μL", "flag": "N", "key": false },
+    { "name": "CRP", "value": "0.3", "unit": "mg/dL", "flag": "N", "key": false },
+    { "name": "Cr", "value": "1.0", "unit": "mg/dL", "flag": "N", "key": false },
+    { "name": "尿酸", "value": "8.2", "unit": "mg/dL", "flag": "H", "key": false }
+  ],
+  "imaging": [
+    { "modality": "腹部超音波", "ja": "左水腎症（軽度）。", "en": "Mild left hydronephrosis.", "key": true },
+    { "modality": "単純CT", "ja": "左尿管膀胱移行部に5mm大の高吸収結石。左水腎・水尿管。", "en": "5 mm hyperdense stone at the left ureterovesical junction with hydroureteronephrosis.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "痛みには波がありますか。", "en": "Does the pain come in waves?", "topic": "character" },
+    { "ja": "痛みは足のつけ根のほうに広がりますか。", "en": "Does the pain spread toward your groin?", "topic": "radiation" },
+    { "ja": "楽になる姿勢はありますか。", "en": "Is there any position that eases it?", "topic": "relieving" },
+    { "ja": "尿の色が赤くなったり、排尿のときに痛みはありますか。", "en": "Any red urine or pain on urination?", "topic": "associated" },
+    { "ja": "熱や寒気はありますか。", "en": "Any fever or chills?", "topic": "negatives" }
+  ],
+  "essentialTopics": ["onset", "character", "radiation", "associated", "negatives", "familyHistory"],
+  "teachingPoints": [
+    { "ja": "突然発症の側腹部痛、鼠径部への放散、肉眼的または顕微鏡的血尿、CVA叩打痛は尿管結石の典型である。", "en": "Sudden flank pain radiating to the groin with hematuria and CVA tenderness is typical." },
+    { "ja": "発熱を伴う閉塞性腎盂腎炎は緊急の尿路ドレナージ（尿管ステント・腎瘻）の適応である。", "en": "Obstruction with fever (obstructive pyelonephritis) needs urgent decompression." },
+    { "ja": "高齢者の同様の痛みでは腹部大動脈瘤破裂を必ず除外する。", "en": "In older patients, always exclude a ruptured abdominal aortic aneurysm." },
+    { "ja": "10mm以下の結石は自然排石を期待でき、NSAIDsで疼痛管理し、α遮断薬で排石を促す。", "en": "Stones ≤10 mm often pass; manage pain with NSAIDs and consider alpha-blockers." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "痛みはウェーブしますか。", "natural": "痛みには波がありますか。", "noteEn": "Colicky pain: 波がある." },
+      { "unnatural": "おしっこはレッドですか。", "natural": "尿の色が赤くなっていませんか。", "noteEn": "Use 尿 and Japanese color words." }
+    ],
+    "quickReply": [
+      { "patientLine": "左の腰が急に痛くなったんです。", "targetTopic": "radiation", "examples": ["痛みはどこかに広がりますか。", "足のつけ根のほうに響きますか。"] },
+      { "patientLine": "痛みが波のように来ます。", "targetTopic": "associated", "examples": ["尿に血が混じっていませんか。", "吐き気はありますか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "左の＿＿叩打痛が陽性であった。", "answer": "CVA", "alternatives": ["肋骨脊柱角", "ろっこつせきちゅうかく"], "hintEn": "costovertebral angle" },
+      { "sentence": "尿検査で＿＿を認めた。", "answer": "血尿", "alternatives": ["尿潜血", "けつにょう"], "hintEn": "hematuria" }
+    ],
+    "explain": [
+      { "term": "尿管結石", "plain": "腎臓でできた小さな石が、おしっこの通り道に詰まっている状態です。", "keywords": ["石", "おしっこ", "詰ま"] },
+      { "term": "水腎症", "plain": "おしっこの流れがせき止められて、腎臓におしっこがたまってふくらんでいる状態です。", "keywords": ["腎臓", "たま", "おしっこ"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "38歳男性。2時間前からの突然の左側腹部痛。体温36.8℃。",
+        "options": ["尿潜血3+と左CVA叩打痛", "血圧148/88mmHg", "毎日ビールを2本", "下痢がないこと"],
+        "answerIndex": 0,
+        "explanationJa": "血尿と CVA 叩打痛の組み合わせが尿管結石を示す。",
+        "explanationEn": "Hematuria plus CVA tenderness points to a ureteral stone."
+      }
+    ]
+  }
+}

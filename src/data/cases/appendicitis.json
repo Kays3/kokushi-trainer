@@ -1,0 +1,111 @@
+{
+  "id": "appendicitis",
+  "area": "消化器",
+  "chiefComplaint": { "ja": "腹痛", "en": "abdominal pain" },
+  "hiddenDiagnosis": {
+    "ja": "急性虫垂炎",
+    "en": "acute appendicitis",
+    "accepted": ["急性虫垂炎", "虫垂炎", "アッペ", "appendicitis", "acute appendicitis", "盲腸"]
+  },
+  "persona": {
+    "age": 22,
+    "sex": "男性",
+    "occupation": "大学生",
+    "speechStyle": "丁寧語だが若者らしく少しくだけた話し方。「〜っす」は使わない。痛みで言葉が短くなる。",
+    "openingLine": "昨日の夜からお腹が痛くて……だんだん右の下のほうが痛くなってきました。",
+    "demeanor": "体を丸めて座っている。歩くと響くので動きたがらない。"
+  },
+  "history": {
+    "onset": "昨日の夜、夕ご飯のあと9時ごろから、なんとなくみぞおちのあたりが痛くなりました。急にではなく、じわじわです。",
+    "duration": "だいたい半日、15時間くらい続いています。",
+    "character": "最初は鈍い感じでしたが、今はズキズキして、ずっと痛いです。",
+    "location": "最初はみぞおちのあたりで、今朝からは右の下のほうに移ってきました。",
+    "radiation": "背中や肩には響かないです。",
+    "severity": "10段階でいうと7くらいです。夜はあまり眠れませんでした。",
+    "timing": "波があるというより、ずっと痛くて、少しずつ強くなっています。",
+    "aggravating": "歩いたり、咳をしたり、車が揺れたりするとお腹に響いて痛いです。",
+    "relieving": "じっと体を丸めていると少しましです。",
+    "associated": "食欲がまったくなくて、朝に1回吐き気がありました。吐いてはいません。少し熱っぽいです。",
+    "negatives": "下痢はないです。血便もないです。おしっこのときに痛いこともないです。",
+    "medications": "普段飲んでいる薬はありません。今回も何も飲んでいません。",
+    "allergies": "薬や食べ物のアレルギーはないです。",
+    "pastHistory": "大きな病気やお腹の手術はしたことがないです。",
+    "familyHistory": "家族に特に病気の人はいないと思います。",
+    "social": "一人暮らしの大学生です。タバコは吸いません。お酒は飲み会のときに少しだけです。周りに同じような症状の人はいません。"
+  },
+  "vitals": {
+    "temperature": 37.8,
+    "heartRate": 96,
+    "systolic": 124,
+    "diastolic": 76,
+    "respiratoryRate": 18,
+    "spo2": 98,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "general", "maneuver": "視診", "ja": "苦悶様顔貌。右股関節を軽度屈曲させている。", "en": "Appears in pain, right hip slightly flexed.", "key": false },
+    { "region": "abdomen", "maneuver": "視診", "ja": "腹部は平坦。手術痕なし。", "en": "Flat abdomen, no surgical scars.", "key": false },
+    { "region": "abdomen", "maneuver": "聴診", "ja": "腸蠕動音はやや減弱。", "en": "Bowel sounds slightly decreased.", "key": false },
+    { "region": "abdomen", "maneuver": "打診", "site": "右下腹部", "ja": "右下腹部に打診痛あり。", "en": "Percussion tenderness in the right lower quadrant.", "key": true },
+    { "region": "abdomen", "maneuver": "触診", "site": "右下腹部", "ja": "McBurney点に圧痛あり。反跳痛（Blumberg徴候）陽性、右下腹部に筋性防御を認める。", "en": "Tenderness at McBurney's point, rebound tenderness (Blumberg sign) positive, guarding in the RLQ.", "key": true },
+    { "region": "abdomen", "maneuver": "触診", "site": "左下腹部", "ja": "左下腹部を圧迫すると右下腹部に痛みが出る（Rovsing徴候陽性）。", "en": "Pressing the LLQ causes RLQ pain (Rovsing sign positive).", "key": true },
+    { "region": "extremities", "maneuver": "その他", "ja": "右股関節の伸展で疼痛増強（腸腰筋徴候陽性）。", "en": "Pain on right hip extension (psoas sign positive).", "key": false },
+    { "region": "chest", "maneuver": "聴診", "ja": "呼吸音清、心雑音なし。", "en": "Clear breath sounds, no murmur.", "key": false }
+  ],
+  "labs": [
+    { "name": "WBC", "value": "14,000", "unit": "/μL", "flag": "H", "key": true },
+    { "name": "好中球", "value": "85", "unit": "%", "flag": "H", "key": true },
+    { "name": "CRP", "value": "5.2", "unit": "mg/dL", "flag": "H", "key": true },
+    { "name": "Hb", "value": "14.8", "unit": "g/dL", "flag": "N", "key": false },
+    { "name": "AST", "value": "22", "unit": "U/L", "flag": "N", "key": false },
+    { "name": "アミラーゼ", "value": "68", "unit": "U/L", "flag": "N", "key": false },
+    { "name": "尿潜血", "value": "(−)", "unit": "", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "腹部造影CT", "ja": "虫垂の腫大（短径11mm）と壁肥厚、周囲脂肪織濃度上昇。糞石あり。遊離ガスなし。", "en": "Enlarged appendix (11 mm) with wall thickening, periappendiceal fat stranding and an appendicolith. No free air.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "痛みはいつから始まりましたか。", "en": "When did the pain start?", "topic": "onset" },
+    { "ja": "最初はどのあたりが痛かったですか。", "en": "Where did it hurt at first?", "topic": "location" },
+    { "ja": "痛みの場所は移りましたか。", "en": "Has the pain moved?", "topic": "location" },
+    { "ja": "歩いたり咳をしたりするとお腹に響きますか。", "en": "Does walking or coughing jar your abdomen?", "topic": "aggravating" },
+    { "ja": "吐き気や食欲はどうですか。", "en": "Any nausea? How is your appetite?", "topic": "associated" },
+    { "ja": "これから採血をしてもよろしいですか。", "en": "May I draw some blood now?" }
+  ],
+  "essentialTopics": ["onset", "location", "associated", "aggravating", "negatives", "pastHistory"],
+  "teachingPoints": [
+    { "ja": "心窩部痛から右下腹部痛への移動は虫垂炎に典型的である（内臓痛から体性痛への移行）。", "en": "Migration of pain from the epigastrium to the RLQ is classic: visceral pain gives way to somatic pain." },
+    { "ja": "食欲不振はほぼ必発で、食欲が保たれていれば虫垂炎の可能性は下がる。", "en": "Anorexia is nearly universal; preserved appetite makes appendicitis less likely." },
+    { "ja": "反跳痛・筋性防御は腹膜刺激徴候であり、炎症が壁側腹膜に及んでいることを示す。", "en": "Rebound tenderness and guarding are signs of peritoneal irritation." },
+    { "ja": "Alvarado スコアで臨床的確率を整理し、画像（エコー・CT）で確認する。", "en": "Use the Alvarado score to frame probability, then confirm with ultrasound or CT." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "献血してもいいですか。", "natural": "採血してもよろしいですか。", "noteEn": "献血 is blood donation. Drawing blood for tests is 採血." },
+      { "unnatural": "痛いはどのぐらいにしてますか。", "natural": "痛みはどのくらい続いていますか。", "noteEn": "Ask about duration with 続いていますか; use the noun 痛み." },
+      { "unnatural": "お腹はどこですか。", "natural": "お腹のどのあたりが痛みますか。", "noteEn": "Ask where it hurts, not where the abdomen is." }
+    ],
+    "quickReply": [
+      { "patientLine": "最初はみぞおちのあたりが痛かったんです。", "targetTopic": "location", "examples": ["今はどこが痛みますか。", "痛みの場所は変わりましたか。"] },
+      { "patientLine": "朝から何も食べたくないです。", "targetTopic": "associated", "examples": ["吐き気や嘔吐はありますか。", "熱っぽさはありますか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "痛みは＿＿から右下腹部へ移動した。", "answer": "心窩部", "alternatives": ["みぞおち", "しんかぶ"], "hintEn": "epigastrium" },
+      { "sentence": "右下腹部に圧痛があり、手を離すと痛みが強くなる＿＿を認めた。", "answer": "反跳痛", "alternatives": ["はんちょうつう", "Blumberg徴候", "ブルンベルグ徴候"], "hintEn": "rebound tenderness" },
+      { "sentence": "炎症反応を確認するため、＿＿をさせてください。", "answer": "採血", "alternatives": ["さいけつ"], "hintEn": "blood draw" }
+    ],
+    "explain": [
+      { "term": "急性虫垂炎", "plain": "いわゆる「盲腸」です。大腸の入り口にある細い袋に炎症が起きている状態です。", "keywords": ["盲腸", "炎症", "腸"] },
+      { "term": "腹膜刺激徴候", "plain": "お腹の内側を覆っている膜まで炎症が広がっているサインです。", "keywords": ["膜", "炎症", "広が"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "22歳男性。昨夜からの腹痛。体温37.8℃。WBC 14,000/μL。",
+        "options": ["心窩部から右下腹部への痛みの移動", "下痢がないこと", "アレルギーがないこと", "飲酒が少量であること"],
+        "answerIndex": 0,
+        "explanationJa": "痛みの移動（migration of pain）は急性虫垂炎を強く示唆する。",
+        "explanationEn": "Migration of pain from the epigastrium to the RLQ strongly suggests appendicitis."
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "inferior-stemi",
+  "area": "循環器",
+  "chiefComplaint": { "ja": "胸痛", "en": "chest pain" },
+  "hiddenDiagnosis": {
+    "ja": "急性下壁心筋梗塞（ST上昇型）",
+    "en": "acute inferior ST-elevation myocardial infarction",
+    "accepted": ["下壁梗塞", "下壁心筋梗塞", "急性心筋梗塞", "心筋梗塞", "STEMI", "AMI", "急性冠症候群", "inferior STEMI", "myocardial infarction"]
+  },
+  "persona": {
+    "age": 64,
+    "sex": "男性",
+    "occupation": "タクシー運転手",
+    "speechStyle": "べらんめえ調ではないが、ややぶっきらぼうな東京の中年男性の話し方。不安で早口になることがある。",
+    "openingLine": "先生、胸がぎゅーっと締めつけられるんだよ。汗が止まらなくて……。",
+    "demeanor": "顔色が悪く、冷や汗をかいている。胸に手を当てている。"
+  },
+  "history": {
+    "onset": "40分くらい前、朝の6時ごろ、車を洗ってたら急に胸が締めつけられてきたんだ。",
+    "duration": "もう40分くらい、ずっと続いてる。休んでも全然おさまらない。",
+    "character": "重たいものが乗っかってるような、ぎゅーっと締めつけられる感じ。刺すような痛みじゃない。",
+    "location": "胸の真ん中あたり。指一本でここ、っていう感じじゃなくて、全体的に。",
+    "radiation": "左の肩から腕のほうと、あごのあたりまで重い感じがする。",
+    "severity": "今まで経験したことがない。10のうち8か9だね。",
+    "timing": "1か月くらい前から、坂道を歩くと胸が重くなることがあったけど、数分休めば治ってた。今日のは全然違う。",
+    "aggravating": "動いても息を吸っても、あんまり変わらない。",
+    "relieving": "座って休んでも楽にならない。",
+    "associated": "冷や汗がすごいし、ちょっと吐き気もある。なんだか息苦しい。",
+    "negatives": "熱はない。咳もない。最近けがもしてないし、長く寝込んでもいない。",
+    "medications": "血圧の薬を飲んでる。アムロジピンだったかな。コレステロールの薬は言われたけど飲んでない。",
+    "allergies": "アレルギーはないよ。",
+    "pastHistory": "10年前から高血圧。健診でコレステロールが高いって言われてる。",
+    "familyHistory": "親父が60前に心臓の病気で亡くなってる。",
+    "social": "タバコは一日一箱、40年吸ってる。酒は毎晩ビール500ml。妻と二人暮らし。"
+  },
+  "vitals": {
+    "temperature": 36.4,
+    "heartRate": 52,
+    "systolic": 98,
+    "diastolic": 60,
+    "respiratoryRate": 22,
+    "spo2": 95,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "general", "maneuver": "視診", "ja": "顔面蒼白、冷汗著明。", "en": "Pale, diaphoretic.", "key": true },
+    { "region": "head_neck", "maneuver": "視診", "ja": "頸静脈怒張なし。", "en": "No jugular venous distension.", "key": false },
+    { "region": "chest", "maneuver": "聴診", "site": "心尖部", "ja": "心音は徐脈、整。Ⅳ音を聴取。心雑音なし。", "en": "Slow regular rhythm, S4 present, no murmur.", "key": true },
+    { "region": "chest", "maneuver": "聴診", "site": "両肺", "ja": "両肺野で副雑音なし。", "en": "No adventitious lung sounds.", "key": false },
+    { "region": "chest", "maneuver": "触診", "ja": "胸壁の圧痛なし（痛みは再現されない）。", "en": "No chest wall tenderness; pain not reproducible.", "key": false },
+    { "region": "extremities", "maneuver": "触診", "ja": "四肢冷感あり。橈骨動脈の左右差なし。下腿浮腫なし。", "en": "Cool extremities, no radial pulse asymmetry, no leg edema.", "key": false }
+  ],
+  "labs": [
+    { "name": "高感度トロポニンT", "value": "0.25", "unit": "ng/mL", "flag": "H", "key": true },
+    { "name": "CK", "value": "380", "unit": "U/L", "flag": "H", "key": true },
+    { "name": "CK-MB", "value": "32", "unit": "U/L", "flag": "H", "key": true },
+    { "name": "WBC", "value": "10,200", "unit": "/μL", "flag": "H", "key": false },
+    { "name": "LDLコレステロール", "value": "168", "unit": "mg/dL", "flag": "H", "key": false },
+    { "name": "D-ダイマー", "value": "0.6", "unit": "μg/mL", "flag": "N", "key": false },
+    { "name": "K", "value": "4.1", "unit": "mEq/L", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "12誘導心電図", "ja": "洞性徐脈（52/分）。Ⅱ・Ⅲ・aVF誘導でST上昇、Ⅰ・aVL誘導で鏡像性ST低下。", "en": "Sinus bradycardia; ST elevation in II, III, aVF with reciprocal ST depression in I and aVL.", "key": true, "image": { "kind": "schematic", "id": "ecg-inferior-stemi" } },
+    { "modality": "胸部X線", "ja": "心拡大なし、肺うっ血なし、縦隔拡大なし。", "en": "No cardiomegaly, congestion or mediastinal widening.", "key": false },
+    { "modality": "心エコー", "ja": "左室下壁の壁運動低下。", "en": "Inferior wall hypokinesis.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "胸の痛みはどのような痛みですか。締めつけられる感じですか。", "en": "What kind of chest pain? Is it a squeezing feeling?", "topic": "character" },
+    { "ja": "痛みはどこかに広がりますか。", "en": "Does the pain spread anywhere?", "topic": "radiation" },
+    { "ja": "冷や汗や吐き気はありますか。", "en": "Any cold sweat or nausea?", "topic": "associated" },
+    { "ja": "以前にも同じような胸の痛みがありましたか。", "en": "Have you had similar chest pain before?", "topic": "timing" },
+    { "ja": "タバコは吸われますか。一日何本くらいですか。", "en": "Do you smoke? About how many a day?", "topic": "social" },
+    { "ja": "ご家族に心臓の病気の方はいますか。", "en": "Anyone in your family with heart disease?", "topic": "familyHistory" }
+  ],
+  "essentialTopics": ["onset", "character", "radiation", "associated", "pastHistory", "social", "familyHistory"],
+  "teachingPoints": [
+    { "ja": "Ⅱ・Ⅲ・aVFのST上昇は下壁梗塞を示し、責任血管は多くが右冠動脈である。", "en": "ST elevation in II, III, aVF localizes to the inferior wall, usually the right coronary artery." },
+    { "ja": "下壁梗塞では洞性徐脈や房室ブロックを合併しやすい。", "en": "Inferior MI is often complicated by sinus bradycardia or AV block." },
+    { "ja": "右室梗塞の合併では右側胸部誘導（V4R）を確認し、硝酸薬による血圧低下に注意する。", "en": "Check right-sided leads (V4R) for RV infarction; nitrates can drop the blood pressure." },
+    { "ja": "STEMIでは発症から再灌流までの時間が予後を左右する（door-to-balloon 90分以内）。", "en": "Time to reperfusion drives outcome; aim for door-to-balloon within 90 minutes." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "胸がどうしましたか。", "natural": "胸がどのように痛みますか。", "noteEn": "Ask about the character of the pain directly." },
+      { "unnatural": "痛みは他のところに行きますか。", "natural": "痛みはほかの場所に広がりますか。", "noteEn": "Radiation is 広がる (or 響く), not 行く." },
+      { "unnatural": "タバコを食べますか。", "natural": "タバコは吸われますか。", "noteEn": "Smoking takes 吸う; 吸われますか is the polite form." }
+    ],
+    "quickReply": [
+      { "patientLine": "胸がぎゅーっと締めつけられるんです。", "targetTopic": "radiation", "examples": ["痛みは肩や腕、あごに広がりますか。", "その痛みはどこかに響きますか。"] },
+      { "patientLine": "前にも坂道で胸が重くなったことがありました。", "targetTopic": "timing", "examples": ["そのときは休むとどのくらいで治まりましたか。", "それはいつごろからですか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "心電図でⅡ・Ⅲ・aVF誘導に＿＿を認めた。", "answer": "ST上昇", "alternatives": ["ＳＴ上昇", "STじょうしょう"], "hintEn": "ST elevation" },
+      { "sentence": "胸痛に加えて著明な＿＿を伴っていた。", "answer": "冷汗", "alternatives": ["冷や汗", "ひやあせ", "れいかん"], "hintEn": "cold sweat / diaphoresis" }
+    ],
+    "explain": [
+      { "term": "急性心筋梗塞", "plain": "心臓に血液を送る血管が詰まって、心臓の筋肉の一部に血が届かなくなっている状態です。", "keywords": ["血管", "詰ま", "心臓"] },
+      { "term": "カテーテル治療", "plain": "手首や足の付け根から細い管を入れて、詰まった心臓の血管を中から広げる治療です。", "keywords": ["管", "広げ", "血管"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "64歳男性。40分続く胸部絞扼感。脈拍52/分、血圧98/60mmHg。",
+        "options": ["Ⅱ・Ⅲ・aVF誘導のST上昇", "体温36.4℃", "D-ダイマー 0.6μg/mL", "下腿浮腫がないこと"],
+        "answerIndex": 0,
+        "explanationJa": "下壁誘導のST上昇と鏡像性変化が下壁STEMIを示す。徐脈も右冠動脈病変に合う。",
+        "explanationEn": "Inferior-lead ST elevation with reciprocal change marks an inferior STEMI; bradycardia fits an RCA lesion."
+      }
+    ]
+  }
+}

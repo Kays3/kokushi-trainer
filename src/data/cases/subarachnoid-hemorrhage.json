@@ -1,0 +1,104 @@
+{
+  "id": "subarachnoid-hemorrhage",
+  "area": "神経",
+  "chiefComplaint": { "ja": "突然の頭痛", "en": "sudden headache" },
+  "hiddenDiagnosis": {
+    "ja": "くも膜下出血（脳動脈瘤破裂）",
+    "en": "subarachnoid hemorrhage from a ruptured cerebral aneurysm",
+    "accepted": ["くも膜下出血", "SAH", "脳動脈瘤破裂", "subarachnoid hemorrhage"]
+  },
+  "persona": {
+    "age": 58,
+    "sex": "女性",
+    "occupation": "小学校教員",
+    "speechStyle": "丁寧語。頭痛がひどく、短く答える。目を閉じがち。",
+    "openingLine": "急に頭が割れるように痛くなって……こんな頭痛は初めてです。",
+    "demeanor": "部屋の明かりをまぶしがり、目を細めている。夫が付き添っている。"
+  },
+  "history": {
+    "onset": "1時間前、台所で洗い物をしていたら、いきなりバットで殴られたみたいに痛くなりました。一瞬で最高の痛さになりました。",
+    "duration": "1時間くらいです。",
+    "character": "頭全体が割れるような痛みです。ズキズキというより、ガーンという感じです。",
+    "location": "頭の後ろのほうから全体に広がっています。",
+    "radiation": "首の後ろも痛くて、首を曲げるとつらいです。",
+    "severity": "人生でいちばんひどい頭痛です。10のうち10です。",
+    "timing": "始まってからずっと同じくらい痛いです。",
+    "aggravating": "明るいところと、首を動かすとひどくなります。",
+    "relieving": "何をしても楽になりません。",
+    "associated": "2回吐きました。痛くなったとき、一瞬ぼーっとしたと夫に言われました。",
+    "negatives": "手足のしびれや力が入らないことはありません。熱もありません。最近頭を打ったこともありません。",
+    "medications": "血圧の薬を飲んでいますが、ときどき飲み忘れます。",
+    "allergies": "ありません。",
+    "pastHistory": "高血圧です。普段から頭痛持ちではありません。",
+    "familyHistory": "母が50代で脳の血管が破れて亡くなりました。",
+    "social": "タバコを一日10本吸っています。お酒は週末にワインを少し。夫と二人暮らしです。",
+    "gynecologic": "閉経は50歳でした。"
+  },
+  "vitals": {
+    "temperature": 36.9,
+    "heartRate": 84,
+    "systolic": 178,
+    "diastolic": 98,
+    "respiratoryRate": 18,
+    "spo2": 98,
+    "consciousness": "JCS Ⅰ-1（ぼんやりしている）、GCS E4V4M6"
+  },
+  "examFindings": [
+    { "region": "general", "maneuver": "視診", "ja": "羞明あり。軽度の意識の混濁。", "en": "Photophobia; mildly clouded consciousness.", "key": true },
+    { "region": "neuro", "maneuver": "その他", "site": "髄膜刺激徴候", "ja": "項部硬直あり。Kernig徴候陽性。", "en": "Nuchal rigidity, Kernig sign positive.", "key": true },
+    { "region": "neuro", "maneuver": "その他", "site": "脳神経", "ja": "瞳孔は左右同大、対光反射正常。眼瞼下垂なし。", "en": "Pupils equal and reactive; no ptosis.", "key": false },
+    { "region": "neuro", "maneuver": "その他", "site": "運動・感覚", "ja": "明らかな麻痺・感覚障害なし。", "en": "No focal motor or sensory deficit.", "key": false },
+    { "region": "head_neck", "maneuver": "その他", "site": "眼底", "ja": "眼底に硝子体下出血を認める。", "en": "Subhyaloid hemorrhage on fundoscopy.", "key": true }
+  ],
+  "labs": [
+    { "name": "WBC", "value": "11,200", "unit": "/μL", "flag": "H", "key": false },
+    { "name": "血糖", "value": "168", "unit": "mg/dL", "flag": "H", "key": false },
+    { "name": "Na", "value": "139", "unit": "mEq/L", "flag": "N", "key": false },
+    { "name": "PT-INR", "value": "1.0", "unit": "", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "頭部単純CT", "ja": "脳底槽からシルビウス裂にかけて星形（ペンタゴン状）の高吸収域。", "en": "Hyperdensity filling the basal cisterns and Sylvian fissures (pentagon/star pattern).", "key": true },
+    { "modality": "3D-CTA", "ja": "前交通動脈に5mm大の動脈瘤。", "en": "5 mm anterior communicating artery aneurysm.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "痛みは突然始まりましたか。何をしているときでしたか。", "en": "Did it start suddenly? What were you doing?", "topic": "onset" },
+    { "ja": "今までに経験したことがある頭痛ですか。", "en": "Have you ever had a headache like this?", "topic": "severity" },
+    { "ja": "首の後ろは痛みますか。首を曲げるとどうですか。", "en": "Does the back of your neck hurt? How about bending it?", "topic": "radiation" },
+    { "ja": "吐いたり、意識が遠くなったりしましたか。", "en": "Did you vomit or nearly pass out?", "topic": "associated" },
+    { "ja": "ご家族に脳の病気の方はいますか。", "en": "Anyone in your family with brain disease?", "topic": "familyHistory" }
+  ],
+  "essentialTopics": ["onset", "severity", "associated", "negatives", "pastHistory", "familyHistory"],
+  "teachingPoints": [
+    { "ja": "「突然」「人生最悪」の頭痛（雷鳴頭痛）はくも膜下出血を第一に考える。", "en": "A sudden 'worst ever' thunderclap headache is SAH until proven otherwise." },
+    { "ja": "発症6時間以内の頭部CTの感度は高いが、陰性でも疑いが強ければ腰椎穿刺（キサントクロミー）を検討する。", "en": "CT within 6 hours is highly sensitive; if negative and suspicion stays high, consider LP for xanthochromia." },
+    { "ja": "再破裂予防のため、鎮痛・鎮静と降圧を行い、刺激を避ける。", "en": "Prevent rebleeding: analgesia, sedation, BP control, minimal stimulation." },
+    { "ja": "動脈瘤の危険因子：高血圧、喫煙、家族歴、多発性嚢胞腎。", "en": "Aneurysm risk factors: hypertension, smoking, family history, ADPKD." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "頭が痛いのは急ですか。", "natural": "頭痛は突然始まりましたか。", "noteEn": "Ask about sudden onset with 突然始まりましたか." },
+      { "unnatural": "これはベストの頭痛ですか。", "natural": "今までで一番ひどい頭痛ですか。", "noteEn": "'Worst headache' is 今までで一番ひどい頭痛." }
+    ],
+    "quickReply": [
+      { "patientLine": "急にバットで殴られたみたいに痛くなりました。", "targetTopic": "associated", "examples": ["吐き気や嘔吐はありましたか。", "意識が遠くなったりしましたか。"] },
+      { "patientLine": "こんな頭痛は初めてです。", "targetTopic": "radiation", "examples": ["首の後ろは痛みますか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "髄膜刺激徴候として＿＿を認めた。", "answer": "項部硬直", "alternatives": ["こうぶこうちょく", "nuchal rigidity"], "hintEn": "nuchal rigidity" },
+      { "sentence": "突然発症の激しい頭痛は＿＿頭痛とよばれる。", "answer": "雷鳴", "alternatives": ["らいめい"], "hintEn": "thunderclap" }
+    ],
+    "explain": [
+      { "term": "くも膜下出血", "plain": "脳の表面を覆う膜の下で、血管のこぶが破れて出血している状態です。", "keywords": ["血管", "破れ", "出血"] },
+      { "term": "脳動脈瘤", "plain": "脳の血管の一部が風船のようにふくらんだ「こぶ」です。", "keywords": ["こぶ", "血管", "ふくら"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "58歳女性。1時間前、家事の最中に突然の激しい頭痛。血圧178/98mmHg。",
+        "options": ["一瞬で痛みが最高になった発症様式", "高血圧の既往", "週末の飲酒", "閉経が50歳"],
+        "answerIndex": 0,
+        "explanationJa": "瞬時に最大となる雷鳴頭痛がくも膜下出血を最も強く示唆する。",
+        "explanationEn": "Peak intensity at onset (thunderclap) is the strongest clue to SAH."
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "ectopic-pregnancy",
+  "area": "産婦人科",
+  "chiefComplaint": { "ja": "下腹部痛・不正出血", "en": "lower abdominal pain and vaginal spotting" },
+  "hiddenDiagnosis": {
+    "ja": "異所性妊娠（右卵管妊娠破裂）",
+    "en": "ruptured right tubal ectopic pregnancy",
+    "accepted": ["異所性妊娠", "子宮外妊娠", "卵管妊娠", "ectopic pregnancy", "tubal pregnancy"]
+  },
+  "persona": {
+    "age": 28,
+    "sex": "女性",
+    "occupation": "美容師",
+    "speechStyle": "標準語のくだけすぎない丁寧語。不安そうで、ときどき言いよどむ。",
+    "openingLine": "1時間くらい前から右の下腹がすごく痛くて……少し出血もあるんです。",
+    "demeanor": "顔色が悪く、ストレッチャーの上で体を丸めている。"
+  },
+  "history": {
+    "onset": "1時間前、仕事中に急に右の下腹が刺すように痛くなりました。",
+    "duration": "1時間くらいです。その前の数日も、右の下腹がちくちくしていました。",
+    "character": "刺すような強い痛みで、今はお腹全体が重いです。",
+    "location": "右の下腹です。今はお腹全体に広がっています。",
+    "radiation": "右の肩の先がなんだか痛いです。",
+    "severity": "10のうち8です。",
+    "timing": "急に強くなって、ずっと続いています。",
+    "aggravating": "動くとひどくなります。",
+    "relieving": "横になって丸まっていると少しだけましです。",
+    "associated": "立ち上がるとふらふらします。少し吐き気があります。",
+    "negatives": "熱はありません。下痢はありません。おしっこのときの痛みもありません。",
+    "medications": "飲んでいません。",
+    "allergies": "ありません。",
+    "pastHistory": "2年前にクラミジアの治療をしました。手術をしたことはありません。",
+    "familyHistory": "特にありません。",
+    "social": "パートナーと同居しています。タバコを一日5本吸います。お酒は付き合い程度です。",
+    "gynecologic": "生理は普段28日周期ですが、最後の生理は7週間前です。3日前から少量の茶色っぽい出血があります。避妊はしたりしなかったりです。妊娠検査はしていません。"
+  },
+  "vitals": {
+    "temperature": 36.6,
+    "heartRate": 118,
+    "systolic": 88,
+    "diastolic": 54,
+    "respiratoryRate": 22,
+    "spo2": 98,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "general", "maneuver": "視診", "ja": "顔面蒼白、冷汗あり。", "en": "Pale and diaphoretic.", "key": true },
+    { "region": "abdomen", "maneuver": "触診", "site": "下腹部", "ja": "右下腹部を中心に圧痛と反跳痛。腹部全体に軽度の筋性防御。", "en": "RLQ-predominant tenderness with rebound; mild diffuse guarding.", "key": true },
+    { "region": "abdomen", "maneuver": "打診", "ja": "腹部の側腹部で濁音（腹腔内液体貯留を示唆）。", "en": "Flank dullness suggesting free intraperitoneal fluid.", "key": false },
+    { "region": "pelvic", "maneuver": "触診", "site": "内診", "ja": "子宮頸部の可動痛（cervical motion tenderness）、右付属器に圧痛。Douglas窩の圧痛と膨隆。", "en": "Cervical motion tenderness, right adnexal tenderness, tender bulging pouch of Douglas.", "key": true },
+    { "region": "pelvic", "maneuver": "視診", "site": "腟鏡診", "ja": "子宮口から少量の暗赤色出血。", "en": "Small amount of dark blood from the cervical os.", "key": false }
+  ],
+  "labs": [
+    { "name": "尿妊娠反応", "value": "陽性", "unit": "", "flag": "H", "key": true },
+    { "name": "血清hCG", "value": "3,200", "unit": "mIU/mL", "flag": "H", "key": true },
+    { "name": "Hb", "value": "9.1", "unit": "g/dL", "flag": "L", "key": true },
+    { "name": "WBC", "value": "11,000", "unit": "/μL", "flag": "H", "key": false },
+    { "name": "CRP", "value": "0.4", "unit": "mg/dL", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "経腟超音波", "ja": "子宮内に胎嚢を認めない。右付属器領域に腫瘤像、Douglas窩と Morison 窩にエコーフリースペース。", "en": "No intrauterine gestational sac; right adnexal mass; free fluid in the pouch of Douglas and Morison's pouch.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "最後の生理はいつでしたか。", "en": "When was your last menstrual period?", "topic": "gynecologic" },
+    { "ja": "妊娠の可能性はありますか。", "en": "Is there any chance you could be pregnant?", "topic": "gynecologic" },
+    { "ja": "不正出血はいつからですか。", "en": "When did the irregular bleeding start?", "topic": "gynecologic" },
+    { "ja": "これまでに性感染症や骨盤の感染症にかかったことはありますか。", "en": "Have you had STIs or pelvic infections?", "topic": "pastHistory" },
+    { "ja": "肩の先に痛みはありますか。", "en": "Any pain at the tip of your shoulder?", "topic": "radiation" }
+  ],
+  "essentialTopics": ["onset", "location", "associated", "gynecologic", "pastHistory"],
+  "teachingPoints": [
+    { "ja": "妊娠可能年齢の女性の腹痛では、必ず最終月経と妊娠の可能性を聞き、妊娠反応を確認する。", "en": "In any woman of reproductive age with abdominal pain, ask the LMP and check a pregnancy test." },
+    { "ja": "hCGが識別域（経腟超音波で約1,500〜2,000mIU/mL）を超えて子宮内に胎嚢がなければ異所性妊娠を強く疑う。", "en": "hCG above the discriminatory zone (~1,500–2,000 by TVUS) with no intrauterine sac strongly suggests ectopic pregnancy." },
+    { "ja": "危険因子：クラミジア感染・骨盤内炎症性疾患の既往、卵管手術、喫煙、異所性妊娠の既往。", "en": "Risk factors: chlamydia/PID, tubal surgery, smoking, prior ectopic." },
+    { "ja": "ショックを伴う破裂例は緊急手術（腹腔鏡下卵管切除術など）の適応である。", "en": "Rupture with shock requires emergency surgery." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "あなたは妊娠ですか。", "natural": "妊娠の可能性はありますか。", "noteEn": "Ask about the possibility, politely, without あなた." },
+      { "unnatural": "最後の生理は何ですか。", "natural": "最後の生理はいつでしたか。", "noteEn": "Ask when (いつ), in the past tense." }
+    ],
+    "quickReply": [
+      { "patientLine": "右の下腹が急に痛くなりました。", "targetTopic": "gynecologic", "examples": ["最後の生理はいつでしたか。", "妊娠の可能性はありますか。"] },
+      { "patientLine": "少し出血もあるんです。", "targetTopic": "pastHistory", "examples": ["以前に性感染症にかかったことはありますか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "妊娠反応陽性だが子宮内に＿＿を認めない。", "answer": "胎嚢", "alternatives": ["たいのう", "GS", "gestational sac"], "hintEn": "gestational sac" },
+      { "sentence": "腹腔内出血による横隔膜刺激で＿＿痛を訴えた。", "answer": "肩", "alternatives": ["右肩", "肩先", "かた"], "hintEn": "shoulder (tip) pain" }
+    ],
+    "explain": [
+      { "term": "異所性妊娠", "plain": "赤ちゃんのもとになる受精卵が、子宮ではなく卵管などの場所についてしまった状態です。", "keywords": ["子宮", "卵管", "受精卵"] },
+      { "term": "腹腔内出血", "plain": "お腹の中で出血していて、血がお腹の中にたまっている状態です。", "keywords": ["お腹", "出血", "たま"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "28歳女性。1時間前からの右下腹部痛。脈拍118/分、血圧88/54mmHg。",
+        "options": ["最終月経が7週間前", "喫煙一日5本", "熱がないこと", "美容師であること"],
+        "answerIndex": 0,
+        "explanationJa": "無月経と腹痛・ショックの組み合わせから異所性妊娠破裂を考え、まず妊娠反応を確認する。",
+        "explanationEn": "Amenorrhea plus pain and shock points to a ruptured ectopic; check a pregnancy test first."
+      }
+    ]
+  }
+}

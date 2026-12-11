@@ -1,0 +1,108 @@
+{
+  "id": "graves-disease",
+  "area": "内分泌・代謝",
+  "chiefComplaint": { "ja": "動悸・体重減少", "en": "palpitations and weight loss" },
+  "hiddenDiagnosis": {
+    "ja": "Basedow病（Graves病）",
+    "en": "Graves' disease",
+    "accepted": ["バセドウ病", "Basedow病", "Graves病", "グレーブス病", "甲状腺機能亢進症", "Graves disease", "hyperthyroidism"]
+  },
+  "persona": {
+    "age": 34,
+    "sex": "女性",
+    "occupation": "看護助手",
+    "speechStyle": "早口で落ち着きがない。標準語の丁寧語。",
+    "openingLine": "最近ずっと胸がドキドキして、ちゃんと食べているのに痩せてきたんです。",
+    "demeanor": "そわそわして手がかすかに震えている。汗ばんでいる。"
+  },
+  "history": {
+    "onset": "3か月くらい前から、なんとなく動悸がするようになりました。",
+    "duration": "3か月です。少しずつひどくなっています。",
+    "character": "じっとしていても心臓がドキドキと速く打っている感じです。",
+    "location": "胸です。",
+    "radiation": "痛みはありません。",
+    "severity": "階段を上ると息が切れて、仕事がつらくなってきました。",
+    "timing": "一日中です。夜も寝つきが悪くなりました。",
+    "aggravating": "暑いところにいるとつらいです。みんなが寒いと言っても私だけ暑いです。",
+    "relieving": "特にありません。",
+    "associated": "食欲はむしろあって、たくさん食べているのに3か月で5kg痩せました。汗をよくかいて、手が震えます。便の回数が増えました。イライラしやすくなりました。",
+    "negatives": "胸の痛みはありません。熱はありません。首が痛いことはありません。",
+    "medications": "飲んでいません。ヨード入りのうがい薬や海藻のサプリも使っていません。",
+    "allergies": "ありません。",
+    "pastHistory": "特にありません。",
+    "familyHistory": "叔母が甲状腺の病気で薬を飲んでいました。",
+    "social": "一人暮らしです。タバコは一日10本吸っています。お酒はほとんど飲みません。",
+    "gynecologic": "最近は生理の量が減って、周期も不規則です。最後の生理は5週間前です。妊娠の可能性はないと思います。"
+  },
+  "vitals": {
+    "temperature": 37.2,
+    "heartRate": 118,
+    "systolic": 142,
+    "diastolic": 62,
+    "respiratoryRate": 18,
+    "spo2": 99,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "head_neck", "maneuver": "視診", "ja": "眼球突出と上眼瞼の後退を認める。", "en": "Exophthalmos and upper lid retraction.", "key": true },
+    { "region": "head_neck", "maneuver": "触診", "ja": "びまん性・弾性軟の甲状腺腫（圧痛なし）。", "en": "Diffuse, soft, non-tender goiter.", "key": true },
+    { "region": "head_neck", "maneuver": "聴診", "site": "甲状腺", "ja": "甲状腺上に血管雑音を聴取する。", "en": "Thyroid bruit.", "key": true },
+    { "region": "chest", "maneuver": "聴診", "ja": "頻脈、整。収縮期駆出性雑音を軽度聴取。", "en": "Regular tachycardia, soft systolic ejection murmur.", "key": false },
+    { "region": "extremities", "maneuver": "視診", "ja": "手指の細かい振戦。皮膚は温かく湿潤。", "en": "Fine finger tremor; warm, moist skin.", "key": true },
+    { "region": "extremities", "maneuver": "その他", "ja": "下腿前面に浮腫なし。", "en": "No pretibial myxedema.", "key": false }
+  ],
+  "labs": [
+    { "name": "TSH", "value": "<0.01", "unit": "μIU/mL", "flag": "L", "key": true },
+    { "name": "FT4", "value": "4.8", "unit": "ng/dL", "flag": "H", "key": true },
+    { "name": "FT3", "value": "15.2", "unit": "pg/mL", "flag": "H", "key": true },
+    { "name": "TRAb", "value": "12.5", "unit": "IU/L", "flag": "H", "key": true },
+    { "name": "ALP", "value": "420", "unit": "U/L", "flag": "H", "key": false },
+    { "name": "総コレステロール", "value": "120", "unit": "mg/dL", "flag": "L", "key": false },
+    { "name": "尿妊娠反応", "value": "陰性", "unit": "", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "甲状腺超音波", "ja": "甲状腺はびまん性に腫大し、カラードプラで血流が著明に増加。", "en": "Diffusely enlarged thyroid with markedly increased color Doppler flow.", "key": true },
+    { "modality": "心電図", "ja": "洞性頻脈（118/分）。心房細動なし。", "en": "Sinus tachycardia, no atrial fibrillation.", "key": false }
+  ],
+  "keyPhrases": [
+    { "ja": "体重はどのくらい変わりましたか。", "en": "How much has your weight changed?", "topic": "associated" },
+    { "ja": "食欲はどうですか。", "en": "How is your appetite?", "topic": "associated" },
+    { "ja": "暑がりになったり、汗をかきやすくなったりしましたか。", "en": "Do you feel hot or sweat more easily?", "topic": "aggravating" },
+    { "ja": "ご家族に甲状腺の病気の方はいますか。", "en": "Anyone in your family with thyroid disease?", "topic": "familyHistory" },
+    { "ja": "最後の生理はいつですか。周期は規則的ですか。", "en": "When was your last period? Is it regular?", "topic": "gynecologic" }
+  ],
+  "essentialTopics": ["onset", "associated", "aggravating", "medications", "familyHistory", "gynecologic"],
+  "teachingPoints": [
+    { "ja": "食欲があるのに体重が減る、暑がり、発汗、振戦、頻脈は甲状腺中毒症の典型である。", "en": "Weight loss despite appetite, heat intolerance, sweating, tremor and tachycardia are classic thyrotoxicosis." },
+    { "ja": "TSH低値・FT4高値・TRAb陽性・眼症状でBasedow病と診断する。無痛性甲状腺炎とは放射性ヨウ素摂取率で区別する。", "en": "Low TSH, high FT4, positive TRAb and eye signs confirm Graves; RAI uptake separates it from painless thyroiditis." },
+    { "ja": "喫煙は甲状腺眼症の増悪因子であり、禁煙指導を行う。", "en": "Smoking worsens Graves orbitopathy; counsel cessation." },
+    { "ja": "抗甲状腺薬（チアマゾール）では無顆粒球症に注意し、発熱・咽頭痛時はすぐに受診するよう説明する。", "en": "With thiamazole, warn about agranulocytosis: fever or sore throat means come in at once." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "体重は落ちましたか、どのくらいを。", "natural": "体重はどのくらい減りましたか。", "noteEn": "Keep the question word inside the clause; 減る is natural." },
+      { "unnatural": "あなたは暑いの人ですか。", "natural": "以前より暑がりになりましたか。", "noteEn": "Heat intolerance is 暑がり; avoid あなた." }
+    ],
+    "quickReply": [
+      { "patientLine": "食べているのに痩せてきたんです。", "targetTopic": "aggravating", "examples": ["暑がりになったり、汗をかきやすくなったりしていませんか。"] },
+      { "patientLine": "手が震えるんです。", "targetTopic": "familyHistory", "examples": ["ご家族に甲状腺の病気の方はいますか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "TSH低値、FT4高値に加え、＿＿が陽性であった。", "answer": "TRAb", "alternatives": ["抗TSH受容体抗体", "TSH受容体抗体"], "hintEn": "TSH receptor antibody" },
+      { "sentence": "診察で手指の＿＿を認めた。", "answer": "振戦", "alternatives": ["しんせん", "ふるえ", "震え"], "hintEn": "tremor" }
+    ],
+    "explain": [
+      { "term": "甲状腺機能亢進症", "plain": "首にある甲状腺というところから、体の元気を出すホルモンが出すぎている状態です。", "keywords": ["ホルモン", "甲状腺", "出すぎ"] },
+      { "term": "無顆粒球症", "plain": "ばい菌と戦う白血球が急に減ってしまう、まれですが大事な副作用です。", "keywords": ["白血球", "減", "副作用"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "34歳女性。3か月の動悸と5kgの体重減少。脈拍118/分。",
+        "options": ["眼球突出とびまん性甲状腺腫", "37.2℃の微熱", "一人暮らし", "生理の量の減少"],
+        "answerIndex": 0,
+        "explanationJa": "眼症状とびまん性甲状腺腫の組み合わせはBasedow病に特徴的である。",
+        "explanationEn": "Eye signs plus diffuse goiter are specific for Graves' disease."
+      }
+    ]
+  }
+}

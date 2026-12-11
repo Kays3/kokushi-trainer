@@ -1,0 +1,107 @@
+{
+  "id": "iron-deficiency-anemia",
+  "area": "血液",
+  "chiefComplaint": { "ja": "息切れ・だるさ", "en": "exertional dyspnea and fatigue" },
+  "hiddenDiagnosis": {
+    "ja": "鉄欠乏性貧血（子宮筋腫による過多月経）",
+    "en": "iron-deficiency anemia due to menorrhagia from uterine fibroids",
+    "accepted": ["鉄欠乏性貧血", "貧血", "小球性貧血", "iron deficiency anemia", "iron-deficiency anemia", "IDA"]
+  },
+  "persona": {
+    "age": 44,
+    "sex": "女性",
+    "occupation": "事務職",
+    "speechStyle": "落ち着いた丁寧語。疲れた様子で、ゆっくり話す。",
+    "openingLine": "半年くらい前から、階段を上るとすぐ息が切れて、とにかく疲れやすいんです。",
+    "demeanor": "顔色が白っぽい。ため息が多い。"
+  },
+  "history": {
+    "onset": "半年くらい前から、少しずつです。はっきりいつからとは言えません。",
+    "duration": "半年くらいです。",
+    "character": "体が重くて、息がすぐ上がる感じです。",
+    "location": "特に痛いところはありません。",
+    "radiation": "ありません。",
+    "severity": "駅の階段を上ると途中で休まないといけません。",
+    "timing": "だんだん悪くなっています。",
+    "aggravating": "動くと息切れします。",
+    "relieving": "休むと治まります。",
+    "associated": "頭がふらっとすることがあります。爪が薄くなって反り返ってきました。なぜか氷をガリガリ食べたくなります。",
+    "negatives": "胸の痛みはありません。黒い便や血便はありません。体重は変わっていません。熱もありません。",
+    "medications": "生理痛のときに痛み止めを飲むくらいです。",
+    "allergies": "ありません。",
+    "pastHistory": "健診で子宮に筋腫があると言われたことがありますが、通院していません。",
+    "familyHistory": "特にありません。",
+    "social": "夫と中学生の娘と三人暮らしです。食事は不規則で、ダイエットのためにお肉はあまり食べません。タバコもお酒もやりません。",
+    "gynecologic": "生理は28日周期で規則的ですが、ここ1、2年で量がすごく増えて、夜用のナプキンでも1時間もたない日があります。レバーのような血の塊も出ます。生理は8日くらい続きます。最後の生理は2週間前に終わりました。"
+  },
+  "vitals": {
+    "temperature": 36.4,
+    "heartRate": 96,
+    "systolic": 112,
+    "diastolic": 66,
+    "respiratoryRate": 16,
+    "spo2": 99,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "head_neck", "maneuver": "視診", "ja": "眼瞼結膜蒼白。舌乳頭の萎縮と口角炎を認める。", "en": "Pale conjunctivae, atrophic glossitis and angular cheilitis.", "key": true },
+    { "region": "extremities", "maneuver": "視診", "ja": "スプーン状爪（匙状爪）を認める。", "en": "Koilonychia (spoon nails).", "key": true },
+    { "region": "chest", "maneuver": "聴診", "ja": "胸骨左縁に収縮期駆出性雑音（Levine 2/6）。", "en": "Grade 2/6 systolic ejection murmur at the left sternal border.", "key": false },
+    { "region": "abdomen", "maneuver": "触診", "site": "下腹部", "ja": "下腹部正中に手拳大の弾性硬の腫瘤を触知する。肝脾腫なし。", "en": "Firm fist-sized midline lower abdominal mass; no hepatosplenomegaly.", "key": true },
+    { "region": "head_neck", "maneuver": "触診", "ja": "リンパ節腫脹なし。", "en": "No lymphadenopathy.", "key": false }
+  ],
+  "labs": [
+    { "name": "Hb", "value": "7.2", "unit": "g/dL", "flag": "L", "key": true },
+    { "name": "MCV", "value": "68", "unit": "fL", "flag": "L", "key": true },
+    { "name": "網赤血球", "value": "0.8", "unit": "%", "flag": "N", "key": false },
+    { "name": "血清鉄", "value": "15", "unit": "μg/dL", "flag": "L", "key": true },
+    { "name": "TIBC", "value": "450", "unit": "μg/dL", "flag": "H", "key": true },
+    { "name": "フェリチン", "value": "3", "unit": "ng/mL", "flag": "L", "key": true },
+    { "name": "血小板", "value": "42万", "unit": "/μL", "flag": "H", "key": false },
+    { "name": "便潜血（2回法）", "value": "陰性", "unit": "", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "経腟超音波", "ja": "子宮体部に径6cmの筋層内筋腫と粘膜下筋腫を認める。", "en": "6 cm intramural fibroid with a submucosal fibroid.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "生理の量はどうですか。以前と比べて増えましたか。", "en": "How heavy are your periods? Heavier than before?", "topic": "gynecologic" },
+    { "ja": "便が黒くなったり、血が混じったりしていませんか。", "en": "Any black or bloody stools?", "topic": "negatives" },
+    { "ja": "氷を無性に食べたくなることはありますか。", "en": "Do you crave ice?", "topic": "associated" },
+    { "ja": "食事はどのようなものをとっていますか。", "en": "What does your diet look like?", "topic": "social" },
+    { "ja": "どのくらい動くと息が切れますか。", "en": "How much activity makes you short of breath?", "topic": "severity" }
+  ],
+  "essentialTopics": ["onset", "severity", "associated", "negatives", "gynecologic", "social"],
+  "teachingPoints": [
+    { "ja": "小球性低色素性貧血では、フェリチン低値・TIBC高値で鉄欠乏性貧血と診断する。", "en": "In microcytic anemia, low ferritin with high TIBC confirms iron deficiency." },
+    { "ja": "閉経前女性では過多月経（子宮筋腫・子宮腺筋症）が最も多い原因。閉経後女性・男性では消化管出血を必ず検索する。", "en": "In premenopausal women, menorrhagia is the commonest cause; in men and postmenopausal women, search the GI tract." },
+    { "ja": "異食症（氷食症）、匙状爪、舌炎は鉄欠乏の徴候である。", "en": "Pica (pagophagia), koilonychia and glossitis are signs of iron deficiency." },
+    { "ja": "鉄剤は貯蔵鉄（フェリチン）が回復するまで、Hb正常化後も数か月続ける。", "en": "Continue iron for months after Hb normalizes, until ferritin recovers." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "生理の血はたくさんですか。", "natural": "生理の量は多いですか。以前と比べてどうですか。", "noteEn": "Ask about 量 (volume) and compare with before." },
+      { "unnatural": "氷が好きですか。", "natural": "氷を無性に食べたくなることはありますか。", "noteEn": "Pica is a craving, not a preference: 無性に食べたくなる." }
+    ],
+    "quickReply": [
+      { "patientLine": "階段を上るとすぐ息が切れるんです。", "targetTopic": "gynecologic", "examples": ["生理の量はどうですか。", "生理の量が増えたりしていませんか。"] },
+      { "patientLine": "最近、氷ばかり食べたくなります。", "targetTopic": "negatives", "examples": ["便が黒くなったり、血が混じったりしていませんか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "MCV 68fLの小球性貧血で、＿＿が3ng/mLと著明に低下していた。", "answer": "フェリチン", "alternatives": ["血清フェリチン", "ferritin"], "hintEn": "ferritin" },
+      { "sentence": "爪が反り返る＿＿を認めた。", "answer": "匙状爪", "alternatives": ["スプーン状爪", "さじじょうそう", "koilonychia"], "hintEn": "koilonychia" }
+    ],
+    "explain": [
+      { "term": "鉄欠乏性貧血", "plain": "血を作る材料の鉄が足りなくなって、血が薄くなっている状態です。", "keywords": ["鉄", "足り", "血"] },
+      { "term": "子宮筋腫", "plain": "子宮にできるこぶのようなもので、がんではありません。生理の量が増える原因になります。", "keywords": ["子宮", "こぶ", "がんではない"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "44歳女性。半年前からの労作時息切れ。Hb 7.2g/dL、MCV 68fL。",
+        "options": ["ここ1、2年の過多月経", "28日周期", "タバコを吸わない", "体重が変わらない"],
+        "answerIndex": 0,
+        "explanationJa": "閉経前女性の鉄欠乏性貧血では過多月経が最も重要な原因である。",
+        "explanationEn": "Heavy menstrual bleeding is the key cause of iron deficiency in premenopausal women."
+      }
+    ]
+  }
+}

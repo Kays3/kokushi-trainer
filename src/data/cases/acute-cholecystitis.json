@@ -1,0 +1,107 @@
+{
+  "id": "acute-cholecystitis",
+  "area": "肝胆膵",
+  "chiefComplaint": { "ja": "右上腹部痛・発熱", "en": "right upper abdominal pain and fever" },
+  "hiddenDiagnosis": {
+    "ja": "急性胆嚢炎（胆嚢結石性）",
+    "en": "acute calculous cholecystitis",
+    "accepted": ["急性胆嚢炎", "胆嚢炎", "胆石性胆嚢炎", "cholecystitis", "acute cholecystitis"]
+  },
+  "persona": {
+    "age": 52,
+    "sex": "女性",
+    "occupation": "パート（スーパーのレジ）",
+    "speechStyle": "標準語の丁寧な話し方。症状をこまかく説明してくれる。",
+    "openingLine": "昨日の夜からみぎの脇腹の上のほうがずっと痛くて、熱も出てきたんです。",
+    "demeanor": "右手で右上腹部を押さえている。深呼吸を避けている。"
+  },
+  "history": {
+    "onset": "昨日の夜、焼肉を食べて2時間くらいしてから痛くなりました。",
+    "duration": "もう18時間くらい続いています。",
+    "character": "最初は差しこむような痛みでしたが、今はずっと重く痛いです。",
+    "location": "右のあばらの下あたりと、みぞおちの右側です。",
+    "radiation": "右の肩から背中のほうにも痛みが響きます。",
+    "severity": "10のうち7くらいです。",
+    "timing": "前にも脂っこいものを食べたあとに同じ場所が痛くなったことが何回かありますが、いつも数時間で治っていました。今回は治りません。",
+    "aggravating": "深く息を吸うと痛みが強くなります。車の振動も響きます。",
+    "relieving": "前かがみでじっとしていると少しましです。",
+    "associated": "吐き気があって、昨日の夜に1回吐きました。今朝から寒気がして熱っぽいです。",
+    "negatives": "目や皮膚が黄色いとは言われていません。尿の色も普段と同じです。便の色も普通です。下痢はありません。",
+    "medications": "特に飲んでいる薬はありません。",
+    "allergies": "エビを食べるとじんましんが出ます。薬のアレルギーはありません。",
+    "pastHistory": "3年前の健診のエコーで胆石があると言われましたが、そのままにしていました。",
+    "familyHistory": "母も胆石で手術をしています。",
+    "social": "夫と高校生の息子と三人暮らしです。タバコは吸いません。お酒はたまにビールを1杯くらいです。",
+    "gynecologic": "生理は不順になってきていて、最後は2か月前です。妊娠の可能性はありません。"
+  },
+  "vitals": {
+    "temperature": 38.2,
+    "heartRate": 102,
+    "systolic": 132,
+    "diastolic": 80,
+    "respiratoryRate": 20,
+    "spo2": 98,
+    "consciousness": "清明"
+  },
+  "examFindings": [
+    { "region": "head_neck", "maneuver": "視診", "ja": "眼球結膜に黄染なし。", "en": "No scleral icterus.", "key": false },
+    { "region": "abdomen", "maneuver": "視診", "ja": "腹部はやや膨隆（肥満）。", "en": "Mildly protuberant abdomen (obesity).", "key": false },
+    { "region": "abdomen", "maneuver": "触診", "site": "右季肋部", "ja": "右季肋部に圧痛。右季肋部を圧迫したまま深吸気させると痛みで吸気が止まる（Murphy徴候陽性）。", "en": "RUQ tenderness; inspiration halts on palpation (Murphy sign positive).", "key": true },
+    { "region": "abdomen", "maneuver": "触診", "site": "右季肋部", "ja": "右季肋部に限局した筋性防御。腫大した胆嚢を触知する。", "en": "Localized guarding in the RUQ; a tender, enlarged gallbladder is palpable.", "key": true },
+    { "region": "abdomen", "maneuver": "打診", "site": "右季肋部", "ja": "右季肋部に叩打痛あり。", "en": "Tenderness on fist percussion over the right costal margin.", "key": true },
+    { "region": "abdomen", "maneuver": "聴診", "ja": "腸蠕動音は正常。", "en": "Normal bowel sounds.", "key": false }
+  ],
+  "labs": [
+    { "name": "WBC", "value": "13,500", "unit": "/μL", "flag": "H", "key": true },
+    { "name": "CRP", "value": "8.6", "unit": "mg/dL", "flag": "H", "key": true },
+    { "name": "T-Bil", "value": "1.1", "unit": "mg/dL", "flag": "N", "key": false },
+    { "name": "AST", "value": "38", "unit": "U/L", "flag": "N", "key": false },
+    { "name": "ALT", "value": "41", "unit": "U/L", "flag": "N", "key": false },
+    { "name": "ALP", "value": "128", "unit": "U/L", "flag": "N", "key": false },
+    { "name": "リパーゼ", "value": "30", "unit": "U/L", "flag": "N", "key": false },
+    { "name": "尿妊娠反応", "value": "陰性", "unit": "", "flag": "N", "key": false }
+  ],
+  "imaging": [
+    { "modality": "腹部超音波", "ja": "胆嚢腫大（長径10cm）、胆嚢壁肥厚（5mm）、頸部に音響陰影を伴う結石の嵌頓。プローブによる圧痛あり（sonographic Murphy徴候陽性）。総胆管の拡張なし。", "en": "Distended gallbladder (10 cm), wall thickening (5 mm), impacted neck stone with acoustic shadow, sonographic Murphy positive; CBD not dilated.", "key": true }
+  ],
+  "keyPhrases": [
+    { "ja": "痛みは食事と関係がありますか。", "en": "Is the pain related to meals?", "topic": "aggravating" },
+    { "ja": "肩や背中に痛みが響きますか。", "en": "Does the pain go to your shoulder or back?", "topic": "radiation" },
+    { "ja": "以前にも同じような痛みがありましたか。", "en": "Have you had this pain before?", "topic": "timing" },
+    { "ja": "目や皮膚が黄色くなったり、尿の色が濃くなったりしていませんか。", "en": "Any yellow eyes or skin, or dark urine?", "topic": "negatives" },
+    { "ja": "最後の生理はいつですか。妊娠の可能性はありますか。", "en": "When was your last period? Could you be pregnant?", "topic": "gynecologic" }
+  ],
+  "essentialTopics": ["onset", "location", "radiation", "timing", "associated", "negatives", "pastHistory", "gynecologic"],
+  "teachingPoints": [
+    { "ja": "脂肪食後の右季肋部痛、右肩への放散痛、Murphy徴候は胆嚢炎の典型像である。", "en": "Postprandial RUQ pain radiating to the right shoulder plus Murphy sign is typical." },
+    { "ja": "黄疸や肝胆道系酵素の上昇が目立つ場合は総胆管結石・急性胆管炎を考える。", "en": "Jaundice or cholestatic enzymes should prompt thoughts of choledocholithiasis or cholangitis." },
+    { "ja": "Tokyo Guidelines 2018 では局所の炎症所見・全身の炎症所見・画像所見で診断し、重症度に応じて早期胆嚢摘出術を検討する。", "en": "Tokyo Guidelines 2018: diagnose by local signs, systemic inflammation and imaging; consider early cholecystectomy by severity grade." }
+  ],
+  "exerciseSeeds": {
+    "fixPhrase": [
+      { "unnatural": "痛みはご飯と友達ですか。", "natural": "痛みは食事と関係がありますか。", "noteEn": "Use 関係がありますか for 'related to'." },
+      { "unnatural": "黄色くなりましたか。", "natural": "目や皮膚が黄色くなっていませんか。", "noteEn": "Name what turned yellow; the negative question is softer." }
+    ],
+    "quickReply": [
+      { "patientLine": "焼肉を食べたあとから痛くなりました。", "targetTopic": "timing", "examples": ["以前にも脂っこいものを食べたあとに痛くなったことはありますか。"] },
+      { "patientLine": "右の肩にも痛みが響きます。", "targetTopic": "associated", "examples": ["吐き気や熱はありますか。", "寒気はありますか。"] }
+    ],
+    "fillGap": [
+      { "sentence": "右季肋部を圧迫したまま深呼吸させると吸気が止まる＿＿が陽性であった。", "answer": "Murphy徴候", "alternatives": ["マーフィー徴候", "Murphy sign", "マーフィーちょうこう"], "hintEn": "Murphy sign" },
+      { "sentence": "痛みは＿＿へ放散していた。", "answer": "右肩", "alternatives": ["みぎかた", "右の肩"], "hintEn": "right shoulder" }
+    ],
+    "explain": [
+      { "term": "急性胆嚢炎", "plain": "肝臓の下にある、消化を助ける液をためる袋に石が詰まって、炎症を起こしている状態です。", "keywords": ["袋", "石", "炎症"] },
+      { "term": "胆石", "plain": "胆汁という消化液の成分が固まってできた石です。", "keywords": ["石", "固ま"] }
+    ],
+    "spotClue": [
+      {
+        "vignette": "52歳女性。脂っこい食事のあとからの右上腹部痛と発熱。T-Bil 1.1mg/dL。",
+        "options": ["Murphy徴候陽性", "黄疸がないこと", "エビアレルギー", "尿の色が普段と同じ"],
+        "answerIndex": 0,
+        "explanationJa": "Murphy徴候は胆嚢の炎症を示す局所所見である。",
+        "explanationEn": "Murphy sign is the local finding of gallbladder inflammation."
+      }
+    ]
+  }
+}
