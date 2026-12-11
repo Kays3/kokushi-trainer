@@ -12,7 +12,10 @@
 }
 
 body {
-  background: var(--background);
+  /* A faint warm wash, echoing the washi of the plates. */
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgb(250 240 220 / 0.55), transparent 70%),
+    var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
 }

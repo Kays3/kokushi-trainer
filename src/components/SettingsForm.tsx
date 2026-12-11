@@ -7,6 +7,7 @@ import { useJapaneseVoices, useSpeak } from "@/lib/speech/hooks";
 interface Config {
   claude: boolean;
   model: string | null;
+  provider?: "openai" | "anthropic" | null;
   whisper: boolean;
   voicevox: boolean;
 }
@@ -35,7 +36,7 @@ export function SettingsForm() {
         <h2 className="mb-2 font-semibold">サーバー側の設定（.env）</h2>
         {cfg ? (
           <ul className="space-y-1">
-            <li>Claude API：{cfg.claude ? `有効（${cfg.model}）` : "未設定。台本モード（オフライン）で動作します"}</li>
+            <li>AIモデル：{cfg.claude ? `有効（${cfg.provider === "openai" ? "OpenAI" : "Claude"}・${cfg.model}）` : "未設定。台本モード（オフライン）で動作します"}</li>
             <li>Whisper：{cfg.whisper ? "有効" : "未設定"}</li>
             <li>VOICEVOX：{cfg.voicevox ? "有効" : "未設定"}</li>
           </ul>

@@ -38,6 +38,7 @@ export const GLOSSARY: Record<string, string> = {
   一般: "single-fact item",
   臨床: "clinical vignette item",
   解説: "explanation",
+  復習: "review of missed items",
   正解: "correct answer",
   言い直し: "rephrase",
   即答: "quick reply",

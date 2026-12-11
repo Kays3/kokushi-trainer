@@ -11,7 +11,7 @@ The app uses no flashcard decks. You take a history from a simulated patient, an
 | Module | State |
 |---|---|
 | 1. 問診 voice trainer | MVP |
-| 3. 国試-style drills | MVP: 20 original seed items covering all 16 areas, timed mode, and Claude-generated items |
+| 3. 国試-style drills | MVP: 24 original seed items covering all 16 areas (a 5-item くも膜下出血 variant set in 神経 with per-option notes and sources), shuffled options, a 復習 list of missed items, timed mode, and model-generated items |
 | 4. Micro-exercises | MVP: five exercise types on a hidden spacing schedule, mixed into sessions |
 | 2. 診察 trainer (animated body, heart and lung audio) | Not started. The interview has a text-only exam panel for now |
 | 5. Images (ECG, CXR, CT, endoscopy, skin) | Not started. The schema already holds attribution for Commons images and ids for SVG schematics |
@@ -139,6 +139,16 @@ The tests cover the case schema (including the leakage checks), the drill schema
 - Offline mode answers only questions whose keywords it recognizes.
 - The seed drill bank is small (20 items). Generated items are validated for structure, not for medical accuracy. Read them critically.
 - The exam panel is text only until module 2 is built.
+
+## Artwork
+
+The decorative images are cropped, compressed copies of plates from 『解体新書』 (Sugita Genpaku, Maeno Ryōtaku and others, 1774). The work is in the public domain. Each image's caption in the app links to its Wikimedia Commons file page, and `src/lib/art.ts` records the same source:
+
+- 筋篇図 (home page): [File:Chiikigakusaga_kaitaishinsho1-0032.jpg](https://commons.wikimedia.org/wiki/File:Chiikigakusaga_kaitaishinsho1-0032.jpg)
+- 「解體圖」 from the frontispiece by Odano Naotake (header and drills): [File:KaitaiShinsho-Frontispiece.jpg](https://commons.wikimedia.org/wiki/File:KaitaiShinsho-Frontispiece.jpg)
+- A text page used as a faint texture (drills): [File:Kaitaishinsho2-0038.jpg](https://commons.wikimedia.org/wiki/File:Kaitaishinsho2-0038.jpg)
+
+Animations use `motion` and follow the operating system's reduce-motion setting.
 
 ## License
 

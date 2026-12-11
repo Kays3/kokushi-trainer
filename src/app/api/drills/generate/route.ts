@@ -13,6 +13,8 @@ const Generated = z.object({
   answer: z.array(z.number().int()),
   explanationJa: z.string(),
   notesEn: z.string(),
+  optionNotesJa: z.array(z.string()),
+  pivotJa: z.string(),
 });
 
 const SYSTEM = `You write ORIGINAL practice questions in the style of the Japanese National Medical Licensing Examination (医師国家試験) for a US-trained physician.
@@ -24,10 +26,12 @@ Rules:
 - Content must match current Japanese guidelines and practice. Avoid contested or region-specific trivia.
 - explanationJa: why the answer is right and why the main distractors are wrong, 2–4 sentences.
 - notesEn: 1–3 short English notes linking to US terminology where it helps.
+- optionNotesJa: exactly five Japanese notes, one per option in the same order. For each option name the specific clue in the stem that supports or rules it out. For the most tempting distractor, say under what changed finding it would become the right answer.
+- pivotJa: one Japanese sentence naming the single finding that decides the answer (判断の分かれ目).
 - answer: zero-based indices of the correct options.`;
 
 export async function POST(req: Request) {
-  if (!claudeEnabled()) return Response.json({ error: "Claude API key not configured" }, { status: 501 });
+  if (!claudeEnabled()) return Response.json({ error: "No model API key configured (OPENAI_API_KEY or ANTHROPIC_API_KEY)" }, { status: 501 });
   const parsed = Body.safeParse(await req.json().catch(() => null));
   if (!parsed.success) return Response.json({ error: "bad request" }, { status: 400 });
   const { area, avoidStems } = parsed.data;
